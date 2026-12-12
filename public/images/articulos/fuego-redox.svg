@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 395" role="img" aria-labelledby="t d">
+<title id="t">Oxidación y reducción en la combustión</title><desc id="d">Esquema conceptual de una reacción redox: el combustible se oxida y el agente oxidante se reduce. Ambas transformaciones ocurren en una misma reacción; el dibujo no representa electrones libres atravesando el espacio.</desc>
+<rect width="960" height="395" rx="18" fill="#f0f2ec"/>
+<text x="480" y="55" text-anchor="middle" font-size="29" font-weight="700" fill="#213d41" font-family="Arial,sans-serif">Combustión: una reacción redox</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<rect x="56" y="102" width="390" height="176" rx="15" fill="#fffdf8" stroke="#cddbd1" stroke-width="2"/>
+<rect x="514" y="102" width="390" height="176" rx="15" fill="#fffdf8" stroke="#cddbd1" stroke-width="2"/>
+<circle cx="251" cy="157" r="32" fill="#e6a18a"/><text x="251" y="168" font-size="29" font-weight="700" fill="#6e372c">−</text>
+<circle cx="709" cy="157" r="32" fill="#aacac7"/><text x="709" y="168" font-size="29" font-weight="700" fill="#224d51">+</text>
+<text x="251" y="219" font-size="27" font-weight="700" fill="#253e40">Oxidación</text><text x="251" y="247" font-size="20" fill="#566d68">Pérdida de electrones</text>
+<text x="709" y="219" font-size="27" font-weight="700" fill="#253e40">Reducción</text><text x="709" y="247" font-size="20" fill="#566d68">Ganancia de electrones</text>
+<path d="M462 187H498" stroke="#c85e42" stroke-width="4" stroke-linecap="round"/><path d="m489 179 9 8-9 8" fill="none" stroke="#c85e42" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="480" y="322" font-size="21" fill="#244346" font-weight="700">Ambos procesos ocurren de manera conjunta.</text>
+<text x="480" y="351" font-size="17" fill="#4e6560">En la combustión habitual, el oxígeno del aire actúa como oxidante.</text>
+</g></svg>
