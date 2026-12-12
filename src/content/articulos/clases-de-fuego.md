@@ -26,7 +26,7 @@ sources:
 
 Un trozo de madera, una pérdida de gas, una instalación eléctrica energizada y una freidora con aceite pueden presentar llamas. Sin embargo, **no estamos ante el mismo tipo de riesgo**. La forma de clasificar el fuego nos ayuda a comprender las diferencias y a evitar una idea peligrosa: que existe un único método de extinción válido para cualquier combustible.
 
-En el [capítulo 1 de la serie Fuego](/articulos/fuego/) explicamos la combustión, el tetraedro, la pirólisis y la transferencia de calor. Ahora vamos a dar un paso más: **clasificar los fuegos a partir de aquello que arde y de determinadas condiciones de riesgo**.
+**La clase de fuego se determina por el material involucrado y, en algunos casos, por condiciones de riesgo particulares.** Identificarla correctamente ayuda a comprender por qué no todos los agentes extintores son compatibles con todos los materiales.
 
 ![Portada científica: clases A, B, C, D y K de fuego](/images/articulos/clases-fuego-portada.svg)
 
@@ -62,7 +62,7 @@ El **artículo 176 del Decreto 351/79**, reglamentario de la Ley de Higiene y Se
 
 La clase A comprende combustibles sólidos ordinarios, como **madera, papel, cartón, telas y muchos otros materiales de uso habitual**.
 
-Cuando se calientan, muchos de estos materiales liberan gases mediante procesos como la pirólisis, que ya abordamos en el primer capítulo. La combustión puede ocurrir con llama y también persistir como **incandescencia o brasas** dentro del material.
+Cuando se calientan, muchos de estos materiales liberan gases mediante procesos como la pirólisis. La combustión puede ocurrir con llama y también persistir como **incandescencia o brasas** dentro del material.
 
 Ese detalle explica una diferencia fundamental: **que la llama desaparezca no siempre significa que la combustión haya terminado**. Puede quedar energía acumulada y material que continúa reaccionando.
 
@@ -72,7 +72,7 @@ Ese detalle explica una diferencia fundamental: **que la llama desaparezca no si
 
 En la clase B encontramos líquidos inflamables o combustibles, como **nafta, alcoholes, solventes y pinturas a base de solventes**, además de gases inflamables como **GLP y gas natural**.
 
-Aquí conviene recordar algo del capítulo anterior: en un líquido, la combustión con llama se desarrolla normalmente en los **vapores** que se mezclan con el oxidante. En los gases combustibles, en cambio, el combustible ya está en estado gaseoso.
+En los líquidos, la combustión con llama se desarrolla normalmente en los **vapores** que se mezclan con el oxidante. En los gases combustibles, en cambio, el combustible ya está en estado gaseoso.
 
 Hay diferencias importantes entre los materiales de esta clase. Un líquido que puede derramarse y extender su superficie, un recipiente cerrado o una fuga de gas a presión no presentan los mismos riesgos. Por eso, **la letra B no es por sí sola una indicación táctica**.
 
@@ -88,7 +88,7 @@ Cuando desaparece la condición de energización, el material que está ardiendo
 
 **Para observar:** no es lo mismo una carcasa plástica que arde con la instalación desconectada que una que sigue energizada. No se puede asumir que la tensión desapareció sin una verificación apropiada.
 
-En este artículo no vamos a indicar maniobras eléctricas ni a elegir equipos concretos. Eso exige formación y procedimientos específicos.
+La intervención ante equipos energizados exige formación específica, procedimientos de seguridad y verificación apropiada de las condiciones eléctricas.
 
 ## Clase D: metales que pueden arder
 
@@ -102,7 +102,7 @@ Por eso, **no se debe inferir que un agente utilizado en clases comunes sea apro
 
 ### ¿Y las baterías de ion-litio?
 
-Es frecuente confundirlas con la clase D porque contienen litio en su denominación. Sin embargo, **una batería de ion-litio convencional no debe clasificarse automáticamente como un fuego de metal litio**. Su comportamiento, los riesgos de fuga térmica y los procedimientos asociados requieren un tratamiento propio. Es un buen tema para un artículo futuro, fuera de esta introducción.
+La palabra *litio* puede llevar a confundir estas baterías con los metales combustibles de clase D. Sin embargo, **una batería de ion-litio convencional no debe clasificarse automáticamente como un fuego de metal litio**. Puede presentar fuga térmica, liberación de gases y otros peligros que requieren evaluar la tecnología y las condiciones presentes, sin asumir que se trata de una combustión de litio metálico.
 
 ## Clase K: aceites y grasas de cocción
 
@@ -112,7 +112,7 @@ Aunque un aceite de cocina es un líquido, este escenario se distingue por las *
 
 Este es un ejemplo claro de por qué clasificar importa: **arrojar agua directamente sobre aceite de cocina muy caliente puede provocar una proyección violenta de material y agravar el peligro**.
 
-Algunos agentes diseñados para estos fuegos pueden actuar combinando enfriamiento y procesos químicos sobre la superficie de la grasa; la explicación detallada pertenece al siguiente bloque de estudio sobre extintores.
+Algunos agentes diseñados para estos fuegos pueden actuar combinando **enfriamiento** y **procesos químicos en la superficie de la grasa**. Eso no implica que cualquier agente extintor sea adecuado para clase K.
 
 ## Una clase no indica automáticamente qué extintor utilizar
 
@@ -128,31 +128,31 @@ La designación **ABC** que puede verse en un extintor no significa que cualquie
 
 *Enfriar, separar el combustible, reducir el oxidante e inhibir reacciones son mecanismos generales. El gráfico no indica qué equipo usar en una emergencia.*
 
-Este esquema se relaciona con el tetraedro del fuego del primer capítulo, pero ahora sabemos que **cada clase presenta características y limitaciones particulares**. Más adelante podemos estudiar los agentes extintores y los extintores portátiles como unidades formativas separadas.
+Estos mecanismos explican cómo puede interrumpirse la combustión, pero **cada clase presenta características y limitaciones particulares**. Conocer el mecanismo no reemplaza la selección de un agente compatible con el combustible y los riesgos presentes.
 
-## Poné a prueba la clasificación
+## Ayuda memoria: ejemplos de clasificación
 
-Antes de seguir, intentá responder mentalmente estos casos:
+Los siguientes escenarios ilustran cómo reconocer la clase a partir del combustible o de una condición particular de riesgo.
 
-| Situación | ¿Qué considerar? |
-| --- | --- |
-| Papeles que arden dentro de una caja | **A:** combustible sólido común |
-| Derrame de solvente inflamado | **B:** líquido inflamable |
-| Tablero eléctrico energizado con aislación que arde | **C:** condición de riesgo eléctrico; el material también debe identificarse |
-| Virutas de magnesio que combustionan | **D:** metal combustible |
-| Aceite de una freidora que se enciende | **K:** aceite de cocción |
+| Situación | Clase | Clave de identificación |
+| --- | --- | --- |
+| Papeles que arden dentro de una caja | **A** | Combustible sólido común |
+| Derrame de solvente inflamado | **B** | Líquido inflamable |
+| Tablero eléctrico energizado con aislación que arde | **C** | Existe riesgo eléctrico; también debe identificarse el material que arde |
+| Virutas de magnesio que combustionan | **D** | Metal combustible |
+| Aceite de una freidora que se enciende | **K** | Aceite o grasa de cocción |
 
-¿Y si hay un equipo eléctrico desconectado que contiene plástico ardiendo? No alcanza con decir «es un aparato eléctrico»: hay que determinar **qué material está ardiendo** y verificar la ausencia de tensión antes de considerar eliminada la condición eléctrica.
+Si se trata de un equipo eléctrico desenergizado con plástico o aislación ardiendo, hay que analizar el **material que participa en la combustión**. Nunca se debe presumir ausencia de tensión sin verificación adecuada.
 
-Estos ejercicios sirven para practicar la **identificación conceptual**, no para resolver una emergencia real sin formación, reconocimiento de riesgos y procedimientos establecidos.
+La tabla es un resumen didáctico y no sustituye el reconocimiento de riesgos ni los procedimientos de emergencia.
 
 ## Para cerrar: identificar antes de actuar
 
-La clasificación de los fuegos es una herramienta básica de la formación bomberil porque obliga a mirar **más allá de la llama**. Nos pide reconocer el combustible, las condiciones que rodean la combustión y los peligros que no siempre son evidentes.
+La clasificación de los fuegos ayuda a reconocer **qué material está ardiendo** y qué condiciones particulares pueden modificar los riesgos. No es una escala de gravedad y tampoco indica, por sí sola, qué agente extintor emplear.
 
-En el primer capítulo estudiamos **qué es el fuego**. En este segundo aprendimos **cómo se clasifican sus distintas manifestaciones**. Con estos fundamentos, el recorrido puede continuar hacia la **extinción y los agentes extintores**, y después hacia los **extintores portátiles**: dos temas vinculados, pero diferentes.
+Distinguir una combustión de sólidos comunes, líquidos o gases inflamables, metales combustibles, aceites de cocción y situaciones con electricidad energizada permite evitar asociaciones incorrectas.
 
-La **hidráulica**, el comportamiento del agua en las instalaciones y las pérdidas de presión merecen una serie propia, con sus explicaciones físicas, gráficos y ejercicios.
+**Clasificar es comprender el combustible y sus peligros, no simplemente memorizar una letra.**
 
 ---
 
