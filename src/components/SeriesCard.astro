@@ -1,0 +1,29 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { path } from '../lib/site';
+import type { ArticleEntry } from '../lib/series';
+interface Props { series: CollectionEntry<'series'>; chapters: ArticleEntry[]; index?: number }
+const { series, chapters, index=0 } = Astro.props;
+const href = path(`series/${series.id}/`);
+const count=chapters.length;
+---
+<article class="article-card article-card--fire article-card--series">
+  <div class="card-visual" aria-hidden="true">
+    <span class="card-num">{String(index+1).padStart(2,'0')}</span>
+    {series.data.image
+      ? <img class="series-card-cover" src={path(series.data.image)} alt="" loading="lazy"/>
+      : <svg viewBox="0 0 230 140" fill="none"><path d="M42 34h120l27 25v62H42zM162 34v25h27M66 69h94M66 85h94M66 101h65" stroke="currentColor" stroke-width="3"/></svg>}
+    <span class="card-visual-caption">CUARTELIA · SERIE DE ARTÍCULOS</span>
+  </div>
+  <div class="card-copy">
+    <div class="card-metadata"><span class="pill pill-dark">Serie</span><span>{count} {count === 1 ? 'capítulo publicado' : 'capítulos publicados'}</span></div>
+    <h3><a href={href}>Serie: {series.data.title}</a></h3>
+    <p>{series.data.description}</p>
+    <div class="card-bottom"><span>LECTURA POR CAPÍTULOS</span><a aria-label={`Explorar serie: ${series.data.title}`} href={href} class="card-arrow">↗</a></div>
+  </div>
+</article>
+<style>
+.series-card-cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
+.article-card--series:has(.series-card-cover) .card-num,
+.article-card--series:has(.series-card-cover) .card-visual-caption{z-index:2;color:#fff;text-shadow:0 1px 5px #112b2c}
+</style>
