@@ -12,6 +12,8 @@ const articulos = defineCollection({
     audience: z.array(z.enum(['Aspirantes', 'Cadetes', 'Bomberos', 'Público general'])).min(1),
     readingMinutes: z.number().int().min(1),
     feature: z.boolean().default(false),
+    series: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/).optional(),
+    chapter: z.number().int().positive().optional(),
     draft: z.boolean().default(false),
     order: z.number().int().optional(),
     // Identificadores de src/components/simulators/<id>.astro
@@ -22,4 +24,15 @@ const articulos = defineCollection({
   }),
 });
 
-export const collections = { articulos };
+const series = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/series' }),
+  schema: z.object({
+    title: z.string(),
+    description: z.string().max(220),
+    image: z.string().startsWith('/').optional(),
+    order: z.number().int().positive(),
+    draft: z.boolean().default(false),
+  }),
+});
+
+export const collections = { articulos, series };
