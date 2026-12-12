@@ -18,7 +18,7 @@ test('ciencia del fuego: el artículo se publica y conserva sus fundamentos',()=
 test('enfoque científico: sin secciones de evolución de incendios estructurales',()=>{
   assert.doesNotMatch(article,/^## .*incendio|^### Incendio controlado por combustible o por ventilación/m);
   assert.doesNotMatch(article,/^## .*humo también forma parte/i);
-  assert.match(article,/En otras entregas desarrollaremos/);
+  assert.doesNotMatch(article,/En otras entregas desarrollaremos|publicación aparte/);
 });
 
 test('diagramas SVG del artículo: archivos seguros, con título y descripción accesible',()=>{
