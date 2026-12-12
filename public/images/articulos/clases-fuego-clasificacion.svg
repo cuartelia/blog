@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 490" role="img" aria-labelledby="title desc">
+<title id="title">Clasificación de los fuegos por el riesgo presente</title>
+<desc id="desc">Diagrama que indica identificar primero el combustible. Si el equipo está energizado se agrega la condición clase C; si está desenergizado se clasifica según el combustible efectivo.</desc>
+<rect width="900" height="490" rx="18" fill="#f0f2ec"/>
+<g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+<text x="450" y="51" font-size="27" font-weight="700" fill="#203c40">¿Qué está ardiendo?</text>
+<text x="450" y="84" font-size="17" fill="#526962">Identificá el combustible y el riesgo asociado.</text>
+</g>
+<rect x="320" y="110" width="260" height="59" rx="9" fill="#244246"/>
+<text x="450" y="147" font-family="Arial" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">Material combustible</text>
+<g stroke="#728b85" stroke-width="3" fill="none"><path d="M450 169v34H230v25M450 203h220v25"/><path d="m223 219 7 9 7-9m426 0 7 9 7-9"/></g>
+<rect x="70" y="231" width="320" height="103" rx="12" fill="#fffdf8" stroke="#cedbd2" stroke-width="2"/>
+<text x="230" y="264" font-family="Arial" font-size="21" font-weight="700" text-anchor="middle" fill="#264247">¿Es un metal combustible</text><text x="230" y="290" font-family="Arial" font-size="21" font-weight="700" text-anchor="middle" fill="#264247">o grasa de cocción?</text>
+<text x="230" y="316" font-family="Arial" font-size="17" text-anchor="middle" fill="#bd482d">D o K</text>
+<rect x="510" y="231" width="320" height="103" rx="12" fill="#fffdf8" stroke="#cedbd2" stroke-width="2"/>
+<text x="670" y="264" font-family="Arial" font-size="21" font-weight="700" text-anchor="middle" fill="#264247">¿Es un sólido común</text><text x="670" y="290" font-family="Arial" font-size="21" font-weight="700" text-anchor="middle" fill="#264247">o un líquido/gas?</text>
+<text x="670" y="316" font-family="Arial" font-size="17" text-anchor="middle" fill="#bd482d">A o B</text>
+<rect x="144" y="359" width="612" height="89" rx="12" fill="#dce8e2"/>
+<text x="450" y="391" text-anchor="middle" font-family="Arial" font-size="20" font-weight="700" fill="#23484a">Si hay equipamiento energizado: considerar clase C</text>
+<text x="450" y="419" text-anchor="middle" font-family="Arial" font-size="17" fill="#3d5f5a">La electricidad agrega un riesgo; no es el combustible.</text>
+</svg>
