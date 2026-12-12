@@ -222,7 +222,7 @@ La idea central es sencilla: **el fuego es un proceso químico acompañado de fe
 
 ---
 
-### Para seguir aprendiendo
+### En síntesis
 
 La combustión reúne transformaciones químicas, transferencia de energía y cambios en los materiales. Reconocer la diferencia entre oxidación, reacción en cadena, retroalimentación térmica, pirólisis, ignición y productos de combustión ayuda a interpretar con mayor claridad los fundamentos del fuego.
 
