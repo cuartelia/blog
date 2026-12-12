@@ -190,7 +190,7 @@ Una vez iniciada la combustión, parte de la energía liberada puede regresar al
 
 **La continuidad de la combustión depende del balance de energía y de las condiciones químicas.** Si el calor que retorna al combustible no resulta suficiente para sostener los procesos necesarios, la combustión puede debilitarse o cesar. Esto es distinto de la reacción química en cadena: una describe procesos químicos entre especies reactivas; la otra, el intercambio de energía con el combustible.
 
-**Importante:** ni el triángulo ni el tetraedro son fórmulas para predecir el desarrollo de un incendio. Son modelos didácticos. En un incendio real también importan la geometría del lugar, la ventilación, la distribución de materiales y las pérdidas de calor.
+**Una aclaración:** el triángulo y el tetraedro son modelos didácticos para comprender la combustión; no son fórmulas capaces de describir por sí solas el comportamiento de un incendio.
 
 La combustión sostenida transforma el material. **¿Qué productos aparecen al final de esa transformación?** Depende de cómo se desarrolle la reacción.
 
@@ -222,6 +222,8 @@ Las llamas pueden emitir luz por distintos mecanismos, entre ellos la emisión d
 
 Una llama azul no garantiza que toda la combustión sea completa, ni una llama amarilla indica por sí sola una temperatura exacta. **El color, por sí mismo, no sirve como termómetro ni como indicador suficiente de seguridad.**
 
+Si conocer la apariencia de la llama no alcanza para interpretar todo el proceso, ¿qué podemos hacer con los conocimientos ya reunidos? Podemos comprender **por qué distintos mecanismos consiguen interrumpir la combustión**.
+
 ## ¿Qué relación tiene todo esto con la extinción?
 
 Después de conocer la reacción, el combustible, la energía y los productos, podemos entender por qué un fuego puede dejar de mantenerse. El tetraedro permite agrupar cuatro **mecanismos generales de extinción**:
@@ -243,13 +245,13 @@ En lugar de recordar definiciones aisladas, conviene relacionar lo que aprendimo
 4. **¿Qué productos puede liberar la combustión, incluso cuando es incompleta?**
 5. **¿Qué nos explica el color de una llama y qué no podemos deducir únicamente al verla?**
 
-La idea central es sencilla: **el fuego es un proceso químico acompañado de fenómenos físicos de transferencia de energía**. Entender sus componentes y límites es una base para la formación bomberil.
+Estas preguntas unen la química con los fenómenos físicos: **el fuego no es una colección de definiciones, sino un proceso en el que cada condición influye sobre las demás**.
 
 
 ---
 
 ### En síntesis
 
-La combustión reúne transformaciones químicas, transferencia de energía y cambios en los materiales. Reconocer la diferencia entre oxidación, reacción en cadena, retroalimentación térmica, pirólisis, ignición y productos de combustión ayuda a interpretar con mayor claridad los fundamentos del fuego.
+Al finalizar el recorrido podemos conectar las piezas: la combustión transforma sustancias y libera energía. **La reacción redox describe el cambio químico; el tetraedro resume las condiciones de la combustión con llama; la pirólisis ayuda a explicar el origen de gases combustibles; y la retroalimentación térmica muestra cómo parte del calor puede favorecer que siga llegando combustible a la reacción.** Los productos de combustión, el humo y la luz de la llama son manifestaciones del mismo proceso.
 
 *Contenido educativo. No reemplaza el entrenamiento práctico supervisado, los protocolos operativos ni la evaluación de riesgos en una emergencia.*
