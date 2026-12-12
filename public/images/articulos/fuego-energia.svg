@@ -1,1 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img" aria-labelledby="t d"><title id="t">Perfil energético de una reacción exotérmica</title><desc id="d">Los reactivos deben superar una barrera de activación para alcanzar productos de menor energía. Es un esquema conceptual, no una escala.</desc><rect width="900" height="420" rx="18" fill="#f0f2ec"/><path d="M92 43v303h734" stroke="#40565a" stroke-width="3" fill="none"/><path d="m83 55 9-15 9 15M813 337l16 9-16 9" stroke="#40565a" stroke-width="3" fill="none"/><path d="M120 226H220C290 226 299 83 425 83S550 273 662 273h130" stroke="#d76243" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M196 226V83M189 98l7-15 7 15" stroke="#385b59" stroke-width="2.5" fill="none" stroke-dasharray="6 6"/><path d="M620 230v44m-7-12 7 12 7-12" stroke="#385b59" stroke-width="2.5"/><g font-family="Arial,sans-serif" font-size="18" fill="#264247"><text x="28" y="34">Energía</text><text x="735" y="390">Avance de reacción</text><text x="116" y="210">Reactivos</text><text x="682" y="258">Productos</text><text x="218" y="119">Barrera de activación</text><text x="558" y="207">Energía liberada</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" role="img" aria-labelledby="title description">
+<title id="title">Perfil de energía de una reacción exotérmica</title>
+<desc id="description">Una curva asciende desde los reactivos hasta un máximo de energía y desciende hacia productos de menor energía. Dos medidas se muestran separadas: energía de activación desde los reactivos al máximo y energía liberada entre reactivos y productos. Diagrama cualitativo sin escala.</desc>
+<rect width="900" height="460" rx="18" fill="#f0f2ec"/>
+<g fill="none" stroke="#445c5e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<path d="M92 72V379H828"/><path d="m84 86 8-14 8 14M814 371l14 8-14 8"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif" fill="#264247">
+<text x="43" y="44" font-size="23" font-weight="700">Energía</text>
+<text x="600" y="429" font-size="20" font-weight="700">Avance de reacción</text>
+</g>
+<!-- Zonas de reactivos y productos: etiquetas bajo las líneas horizontales. -->
+<path d="M144 262H245 C320 262 330 148 445 148 S600 333 692 333 H785"
+      stroke="#d96242" stroke-width="7" fill="none" stroke-linecap="round"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#264247" font-size="19" font-weight="700">
+<text x="145" y="300">Reactivos</text>
+<text x="696" y="364">Productos</text>
+</g>
+<!-- Energía de activación: entre el nivel inicial y el máximo, con rótulo por encima. -->
+<path d="M445 148H360M245 262H360" fill="none" stroke="#91aaa4" stroke-width="2" stroke-dasharray="5 6"/>
+<path d="M360 259V151m-6 11 6-11 6 11m-12 86 6 11 6-11" fill="none" stroke="#365a5a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="205" y="85" width="268" height="44" rx="7" fill="#f0f2ec"/>
+<text x="218" y="114" fill="#264247" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700">Energía de activación</text>
+<!-- Energía liberada: diferencia vertical neta de los reactivos a los productos, medida lejos de la curva. -->
+<path d="M245 262H810M785 333H810" fill="none" stroke="#91aaa4" stroke-width="2" stroke-dasharray="5 6"/>
+<path d="M810 265V330m-6-11 6 11 6-11m-12-43 6-11 6 11" fill="none" stroke="#365a5a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="632" y="206" width="192" height="38" rx="7" fill="#f0f2ec"/>
+<text x="643" y="232" fill="#264247" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700">Energía liberada</text>
+</svg>
