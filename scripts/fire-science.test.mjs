@@ -63,3 +63,27 @@ test('revisión visual: el gráfico separa los rótulos de la curva y los contro
   assert.match(behavior,/flame\?\.classList\.toggle\('off'/);
   assert.match(behavior,/setStep\(Number\(b\.dataset\.pyroStep\)\)/);
 });
+
+test('capítulo 1 refuerza el módulo introductorio sin duplicar clasificación',()=>{
+  for(const word of ['reacción redox','oxidación-reducción','radicales','Retroalimentación térmica','Humo: qué es','La llama:','ignición espontánea','Autoignición']){
+    assert.ok(article.toLowerCase().includes(word.toLowerCase()),'Falta concepto '+word);
+  }
+  assert.doesNotMatch(article,/^## Clase [ABCDK]:/m);
+  assert.match(article,/^date: 2026-12-11$/m);
+  assert.match(article,/^chapter: 1$/m);
+});
+
+test('los diagramas de redox y retroalimentación son accesibles y no ejecutan scripts',()=>{
+  for(const name of ['fuego-redox','fuego-retroalimentacion']){
+    const svg=read('public/images/articulos/'+name+'.svg');
+    assert.match(svg,/<svg /);
+    assert.match(svg,/<title /);
+    assert.match(svg,/<desc /);
+    assert.doesNotMatch(svg,/<script|<foreignObject|onload=/i);
+    assert.ok(article.includes('/images/articulos/'+name+'.svg'));
+  }
+});
+
+test('cierre del capítulo uno sin comentarios sobre planificación editorial',()=>{
+  assert.doesNotMatch(article,/En otras entregas desarrollaremos|próximo capítulo|artículo futuro|serie propia/i);
+});
