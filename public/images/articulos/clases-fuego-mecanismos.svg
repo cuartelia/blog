@@ -29,13 +29,15 @@
 <g transform="translate(490 85)">
 <rect width="214" height="278" rx="15" fill="#fffdf8"/>
 <circle cx="107" cy="93" r="56" fill="#e1e9e0"/>
-<!-- Menor disponibilidad de oxidante representada por moléculas atenuadas. -->
-<g font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700">
-<text x="84" y="82" fill="#527e70">O₂</text>
-<text x="120" y="104" fill="#aabfb5">O₂</text>
-<text x="71" y="124" fill="#c6d4cb">O₂</text>
+<!-- De arriba hacia abajo hay menos moléculas representadas y menor opacidad. -->
+<g font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700">
+<text x="75" y="78" fill="#527e70">O₂</text>
+<text x="123" y="78" fill="#527e70">O₂</text>
+<text x="81" y="110" fill="#aabfb5">O₂</text>
+<text x="86" y="141" fill="#c6d4cb">O₂</text>
 </g>
-<path d="M87 135H133m-11-9 11 9-11 9" stroke="#c56e50" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- Flecha vertical descendente: reducción de oxidante disponible. -->
+<path d="M136 96V142m-10-10 10 10 10-10" stroke="#c56e50" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="107" y="185" font-size="20" font-weight="700" fill="#223f44">Oxidante</text>
 <text x="107" y="217" font-size="15" fill="#506660">Reducir su</text>
 <text x="107" y="238" font-size="15" fill="#506660">disponibilidad</text>
