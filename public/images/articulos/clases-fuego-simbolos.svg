@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 360" role="img" aria-labelledby="title description">
+<title id="title">Identificación didáctica de clases de fuego A, B, C, D y K</title>
+<desc id="description">Cinco fichas muestran A en triángulo verde, B en cuadrado rojo, C en círculo azul, D en estrella amarilla y K en hexágono oscuro, junto a una breve descripción. Los símbolos son esquemáticos y deben contrastarse con la etiqueta de cada extintor.</desc>
+<rect width="1100" height="360" rx="16" fill="#f0f2ec"/>
+<g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+<g transform="translate(22 18)">
+<rect width="201" height="314" rx="13" fill="#fffdf8"/>
+<path d="M100 35L171 168H29Z" fill="#327b5c"/>
+<text x="100" y="136" font-size="68" fill="white" font-weight="700">A</text>
+<text x="100" y="220" font-size="22" font-weight="700" fill="#244047">Sólidos</text>
+<text x="100" y="249" font-size="16" fill="#50625c">Madera, papel,</text>
+<text x="100" y="270" font-size="16" fill="#50625c">telas</text>
+</g>
+<g transform="translate(237 18)">
+<rect width="201" height="314" rx="13" fill="#fffdf8"/>
+<rect x="42" y="45" width="116" height="116" rx="5" fill="#bd4546"/>
+<text x="100" y="131" font-size="68" fill="white" font-weight="700">B</text>
+<text x="100" y="220" font-size="22" font-weight="700" fill="#244047">Líquidos y gases</text>
+<text x="100" y="249" font-size="16" fill="#50625c">Nafta, solventes,</text>
+<text x="100" y="270" font-size="16" fill="#50625c">GLP</text>
+</g>
+<g transform="translate(452 18)">
+<rect width="201" height="314" rx="13" fill="#fffdf8"/>
+<circle cx="100" cy="103" r="66" fill="#346eab"/>
+<text x="100" y="128" font-size="68" fill="white" font-weight="700">C</text>
+<text x="100" y="220" font-size="22" font-weight="700" fill="#244047">Energía eléctrica</text>
+<text x="100" y="249" font-size="16" fill="#50625c">Equipos aún</text>
+<text x="100" y="270" font-size="16" fill="#50625c">energizados</text>
+</g>
+<g transform="translate(667 18)">
+<rect width="201" height="314" rx="13" fill="#fffdf8"/>
+<path d="M100 29L119 80L174 82L132 116L148 168L100 138L52 168L68 116L26 82L81 80Z" fill="#e9ba4e" stroke="#a67f2d" stroke-width="2"/>
+<text x="100" y="128" font-size="68" fill="#253b40" font-weight="700">D</text>
+<text x="100" y="220" font-size="22" font-weight="700" fill="#244047">Metales</text>
+<text x="100" y="249" font-size="16" fill="#50625c">Magnesio, sodio,</text>
+<text x="100" y="270" font-size="16" fill="#50625c">titanio</text>
+</g>
+<g transform="translate(882 18)">
+<rect width="196" height="314" rx="13" fill="#fffdf8"/>
+<path d="M55 44H141L177 103L141 162H55L19 103Z" fill="#414b4f"/>
+<text x="98" y="129" font-size="68" fill="white" font-weight="700">K</text>
+<text x="98" y="220" font-size="22" font-weight="700" fill="#244047">Cocción</text>
+<text x="98" y="249" font-size="16" fill="#50625c">Aceites y grasas</text>
+<text x="98" y="270" font-size="16" fill="#50625c">de cocina</text>
+</g>
+</g>
+</svg>
