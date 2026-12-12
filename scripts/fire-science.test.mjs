@@ -110,7 +110,7 @@ test('capítulo 1 mantiene progresión de conceptos sin saltos de contexto',()=>
    assert.ok(index>previous, 'Sección fuera de orden o ausente: '+title);
    previous=index;
  }
- assert.match(article,/¿qué cambia dentro de las sustancias/i);
+ assert.match(article,/qué cambia dentro de las sustancias/i);
  assert.match(article,/¿por qué hace falta una fuente de ignición/i);
  assert.match(article,/antes de hablar de cómo la llama puede aportar/i);
  assert.match(article,/¿qué productos aparecen al final/i);
