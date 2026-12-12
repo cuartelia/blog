@@ -60,6 +60,10 @@ El **artículo 176 del Decreto 351/79**, reglamentario de la Ley de Higiene y Se
 
 El manual santafesino ilustra una identificación tradicional: **A** dentro de un triángulo verde, **B** en un cuadrado rojo, **C** en un círculo azul y **D** en una estrella amarilla (pág. 36). Es una ayuda visual para estudiar, **no un reemplazo de la rotulación y las certificaciones de cada extintor**. La clase K se identifica aparte.
 
+![Símbolos didácticos para las clases A, B, C, D y K](/images/articulos/clases-fuego-simbolos.svg)
+
+*Referencia visual de estudio; no sustituye el marcado normativo y las clases indicadas en cada equipo.*
+
 ![Diagrama de clasificación según el material combustible y el riesgo eléctrico](/images/articulos/clases-fuego-clasificacion.svg)
 
 *Primero identificamos el material combustible. La electricidad energizada agrega una condición particular que requiere atención específica.*
