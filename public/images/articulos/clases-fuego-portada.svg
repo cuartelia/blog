@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+<title id="title">Clases de fuego: cinco categorías de clasificación</title>
+<desc id="desc">Portada editorial con las clases A, B, C, D y K, ilustradas con madera, líquido, electricidad, metal y aceite de cocina.</desc>
+<rect width="1200" height="620" rx="24" fill="#172f33"/>
+<g fill="none" stroke="#4a6766" opacity=".3"><path d="M0 155H1200M0 310H1200M0 465H1200M200 0V620M400 0V620M600 0V620M800 0V620M1000 0V620"/></g>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="66" y="72" font-size="22" font-weight="700" letter-spacing="4" fill="#eaa482">CIENCIA DEL FUEGO</text>
+<text x="65" y="137" font-size="51" font-weight="700" fill="#f9f7ee">No todos los fuegos son iguales</text>
+<text x="67" y="176" font-size="23" fill="#b9c9c4">Clasificación según el material involucrado y los riesgos asociados</text>
+</g>
+<g transform="translate(55 235)">
+<rect width="204" height="296" rx="16" fill="#f7f4e9"/>
+<circle cx="102" cy="73" r="44" fill="#d1e2d8"/><text x="102" y="88" text-anchor="middle" font-family="Arial" font-size="46" font-weight="700" fill="#315c50">A</text>
+<g fill="none" stroke="#a66340" stroke-width="12" stroke-linecap="round"><path d="M61 173l79 58M139 173l-78 58"/></g>
+<g font-family="Arial" text-anchor="middle"><text x="102" y="264" font-size="22" font-weight="700" fill="#203b3d">Sólidos</text><text x="102" y="285" font-size="15" fill="#4c625d">Madera · papel</text></g>
+</g>
+<g transform="translate(277 235)">
+<rect width="204" height="296" rx="16" fill="#f7f4e9"/>
+<rect x="59" y="29" width="86" height="86" rx="12" fill="#e4b9a7"/><text x="102" y="91" text-anchor="middle" font-family="Arial" font-size="46" font-weight="700" fill="#a64331">B</text>
+<path d="M101 149c-19 27-39 52-39 71a40 40 0 0 0 80 0c0-19-21-45-41-71Z" fill="#d96546"/>
+<path d="M79 219c0 15 10 23 22 25" fill="none" stroke="#ffcb92" stroke-width="7" stroke-linecap="round"/>
+<g font-family="Arial" text-anchor="middle"><text x="102" y="264" font-size="22" font-weight="700" fill="#203b3d">Líquidos y gases</text><text x="102" y="285" font-size="15" fill="#4c625d">Nafta · solventes</text></g>
+</g>
+<g transform="translate(499 235)">
+<rect width="204" height="296" rx="16" fill="#f7f4e9"/>
+<circle cx="102" cy="73" r="44" fill="#b7d5dd"/><text x="102" y="88" text-anchor="middle" font-family="Arial" font-size="46" font-weight="700" fill="#325b69">C</text>
+<path d="M115 145l-42 58h29l-15 47 48-69h-31l11-36Z" fill="#d29d48"/>
+<g font-family="Arial" text-anchor="middle"><text x="102" y="264" font-size="22" font-weight="700" fill="#203b3d">Riesgo eléctrico</text><text x="102" y="285" font-size="15" fill="#4c625d">Equipo energizado</text></g>
+</g>
+<g transform="translate(721 235)">
+<rect width="204" height="296" rx="16" fill="#f7f4e9"/>
+<circle cx="102" cy="73" r="44" fill="#d8d3de"/><text x="102" y="88" text-anchor="middle" font-family="Arial" font-size="46" font-weight="700" fill="#66516e">D</text>
+<g fill="#8c9e9d" stroke="#415d60" stroke-width="5"><path d="M103 156l39 22v45l-39 22-39-22v-45Z"/><path d="M103 156v44l39-22M103 200l-39-22M103 200v45"/></g>
+<g font-family="Arial" text-anchor="middle"><text x="102" y="264" font-size="22" font-weight="700" fill="#203b3d">Metales</text><text x="102" y="285" font-size="15" fill="#4c625d">Magnesio · sodio</text></g>
+</g>
+<g transform="translate(943 235)">
+<rect width="204" height="296" rx="16" fill="#f7f4e9"/>
+<circle cx="102" cy="73" r="44" fill="#e7d6aa"/><text x="102" y="88" text-anchor="middle" font-family="Arial" font-size="46" font-weight="700" fill="#81653d">K</text>
+<g fill="none" stroke="#5e7774" stroke-width="8" stroke-linecap="round"><path d="M45 196h116l-14 43H60Z"/><path d="M161 207h26"/><path d="M61 189c6-12 20-12 26 0m9-9c6-12 20-12 26 0m9 9c6-12 20-12 26 0" stroke="#d49d56" stroke-width="5"/></g>
+<g font-family="Arial" text-anchor="middle"><text x="102" y="264" font-size="22" font-weight="700" fill="#203b3d">Aceites de cocina</text><text x="102" y="285" font-size="15" fill="#4c625d">Grasas de cocción</text></g>
+</g>
+<text x="66" y="581" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#afc3bb">CUARTELIA · SERIE FUEGO · CAPÍTULO 02</text>
+</svg>

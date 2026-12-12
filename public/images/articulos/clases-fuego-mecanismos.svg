@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 410" role="img" aria-labelledby="title desc">
+<title id="title">Cuatro formas generales de interrumpir el fuego</title>
+<desc id="desc">Esquema de mecanismos conceptuales: enfriamiento, separación del combustible, reducción del oxidante e inhibición de reacciones en cadena. No prescribe la elección de equipos.</desc>
+<rect width="960" height="410" rx="20" fill="#f0f2ec"/>
+<text x="480" y="51" font-family="Arial" font-size="26" text-anchor="middle" font-weight="700" fill="#244247">Cuatro mecanismos, distintos efectos</text>
+<g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+<g transform="translate(32 89)">
+<rect width="210" height="263" rx="14" fill="#fffdf8"/><circle cx="105" cy="93" r="47" fill="#d8e8ea"/><path d="M105 50c-19 27-30 42-30 60a30 30 0 0 0 60 0c0-18-11-33-30-60Z" fill="#679ca9"/><text x="105" y="174" font-size="20" font-weight="700" fill="#223f44">Enfriamiento</text><text x="105" y="202" font-size="15" fill="#506660">Retirar energía</text><text x="105" y="221" font-size="15" fill="#506660">térmica</text>
+</g>
+<g transform="translate(260 89)">
+<rect width="210" height="263" rx="14" fill="#fffdf8"/><circle cx="105" cy="93" r="47" fill="#f4e1d2"/><path d="M82 103h46M105 74v58" stroke="#d8754b" stroke-width="10" stroke-linecap="round"/><path d="M68 65l74 75" stroke="#903f32" stroke-width="7"/><text x="105" y="174" font-size="20" font-weight="700" fill="#223f44">Separación</text><text x="105" y="202" font-size="15" fill="#506660">Aislar el</text><text x="105" y="221" font-size="15" fill="#506660">combustible</text>
+</g>
+<g transform="translate(488 89)">
+<rect width="210" height="263" rx="14" fill="#fffdf8"/><circle cx="105" cy="93" r="47" fill="#e1e9e0"/><text x="105" y="107" font-size="38" font-weight="700" fill="#6d8d7c">O₂</text><path d="M74 122h62" stroke="#c66a4f" stroke-width="6"/><text x="105" y="174" font-size="20" font-weight="700" fill="#223f44">Oxidante</text><text x="105" y="202" font-size="15" fill="#506660">Reducir su</text><text x="105" y="221" font-size="15" fill="#506660">disponibilidad</text>
+</g>
+<g transform="translate(716 89)">
+<rect width="210" height="263" rx="14" fill="#fffdf8"/><circle cx="105" cy="93" r="47" fill="#e7e0ea"/><g stroke="#9277a4" stroke-width="5"><path d="M76 76l27 18 26-20M103 94l-4 31M103 94l33 22"/></g><path d="M70 127l69-68" stroke="#ba5b47" stroke-width="7"/><text x="105" y="174" font-size="20" font-weight="700" fill="#223f44">Inhibición</text><text x="105" y="202" font-size="15" fill="#506660">Interrumpir reacciones</text><text x="105" y="221" font-size="15" fill="#506660">en cadena</text>
+</g></g>
+<text x="480" y="388" font-family="Arial" font-size="15" text-anchor="middle" fill="#58716b">Modelo conceptual; la elección de un agente extintor requiere evaluación y procedimientos específicos.</text>
+</svg>
