@@ -49,3 +49,17 @@ test('no reactivamos otros simuladores del laboratorio',()=>{
   assert.doesNotMatch(availability,/^\s*['"](?:pressure|heat)['"],?\s*$/m);
   assert.match(read('src/components/ArticleCard.astro'),/fuego-portada\.svg/);
 });
+
+test('revisión visual: el gráfico separa los rótulos de la curva y los controles son botones',()=>{
+  const chart=read('public/images/articulos/fuego-energia.svg');
+  assert.match(chart,/Energía de activación/);
+  assert.match(chart,/Energía liberada/);
+  assert.match(chart,/rect x="632" y="206"/);
+  assert.match(component,/data-fire-state-label/);
+  assert.match(component,/class="fire-state-flame"/);
+  assert.match(component,/data-pyro-step="0"/);
+  assert.match(component,/data-pyro-step="4"/);
+  assert.doesNotMatch(component,/data-pyro-stage|id="fire-pyro-stage"/);
+  assert.match(behavior,/flame\?\.classList\.toggle\('off'/);
+  assert.match(behavior,/setStep\(Number\(b\.dataset\.pyroStep\)\)/);
+});
