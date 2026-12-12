@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 515" role="img" aria-labelledby="t d">
+<title id="t">Retroalimentación térmica de la combustión</title><desc id="d">Una combustión libera energía; parte calienta más combustible y puede favorecer la pirólisis y nueva combustión, mientras otra parte se pierde hacia el entorno. Es un esquema conceptual, no una predicción operativa.</desc>
+<rect width="960" height="515" rx="18" fill="#f0f2ec"/>
+<g font-family="Arial,sans-serif" text-anchor="middle" fill="#224145">
+<text x="480" y="52" font-size="28" font-weight="700">Retroalimentación térmica</text>
+<rect x="326" y="106" width="308" height="80" rx="13" fill="#da6f4c"/>
+<text x="480" y="140" font-size="23" font-weight="700" fill="#fff">Combustión</text><text x="480" y="167" font-size="18" fill="#fff">Libera energía</text>
+<rect x="47" y="273" width="341" height="92" rx="13" fill="#fffdf8" stroke="#b9d2c8" stroke-width="2"/>
+<text x="218" y="309" font-size="22" font-weight="700">Calienta más combustible</text><text x="218" y="337" font-size="18">Puede favorecer pirólisis</text>
+<rect x="579" y="273" width="334" height="92" rx="13" fill="#fffdf8" stroke="#b9d2c8" stroke-width="2"/>
+<text x="746" y="309" font-size="22" font-weight="700">Pérdidas de energía</text><text x="746" y="337" font-size="18">Hacia materiales y entorno</text>
+<g fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M404 186 218 263m8-15-8 15 17 1" stroke="#da6f4c"/>
+<path d="M556 186 746 263m-16-1 16 1-7-16" stroke="#6e8985"/>
+<path d="M215 365v68h264V193m-11 13 11-13 11 13" stroke="#da6f4c"/>
+</g>
+<text x="349" y="421" font-size="17" font-weight="700" fill="#a95139">Aporte de calor al combustible</text>
+<text x="480" y="475" font-size="17" fill="#596c68">El balance entre aporte y pérdidas influye en la continuidad de la combustión.</text>
+</g></svg>
