@@ -4,24 +4,40 @@ import FireScienceBehavior from './FireScienceBehavior.astro';
 <div class="fire-interactives" data-fire-experiences>
   <section class="fire-demo" data-fire-tetra data-fire-attach="tetra" aria-labelledby="fire-tetra-title">
     <h3 id="fire-tetra-title">Explorá el tetraedro del fuego</h3>
-    <p class="fire-intro">Seleccioná cada factor para retirarlo o incorporarlo nuevamente al modelo. ¿Qué necesita una combustión con llama para mantenerse?</p>
+    <p class="fire-intro">Retirá o incorporá cada factor. Observá cómo cambia el modelo de combustión con llama.</p>
     <div class="fire-tetra">
-      <svg viewBox="0 0 320 250" role="img" aria-label="Cuatro caras coloreadas representan combustible, oxidante, calor y reacción en cadena">
-        <polygon data-piece="combustible" points="160,23 22,212 160,177" fill="#eb6848"/>
-        <polygon data-piece="oxidante" points="160,23 160,177 298,212" fill="#e7a36f"/>
-        <polygon data-piece="calor" points="22,212 160,177 298,212" fill="#a2bbb3"/>
-        <polygon data-piece="reacción en cadena" points="160,23 22,212 298,212" fill="none" stroke="#30494a" stroke-width="7" stroke-dasharray="12 8"/>
-        <g font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="#19383a" text-anchor="middle"><text x="74" y="140" transform="rotate(-49 74 140)">Combustible</text><text x="247" y="140" transform="rotate(49 247 140)">Oxidante</text><text x="160" y="208">Calor</text><text x="160" y="239">Reacción en cadena</text></g>
-      </svg>
-      <div>
+      <div class="fire-tetra-visuals">
+        <svg class="fire-tetra-diagram" viewBox="0 0 320 320" role="img" aria-labelledby="tetra-svg-title tetra-svg-desc">
+          <title id="tetra-svg-title">Cuatro factores del fuego</title>
+          <desc id="tetra-svg-desc">Esquema conceptual triangular de cuatro factores; las etiquetas están fuera de las aristas para mejorar la lectura.</desc>
+          <polygon data-piece="combustible" points="160,62 45,231 160,198" fill="#eb6848"/>
+          <polygon data-piece="oxidante" points="160,62 160,198 275,231" fill="#e7a36f"/>
+          <polygon data-piece="calor" points="45,231 160,198 275,231" fill="#a2bbb3"/>
+          <polygon data-piece="reacción en cadena" points="160,62 45,231 275,231" fill="none" stroke="#30494a" stroke-width="5" stroke-dasharray="10 8"/>
+          <g fill="#203d3d" font-family="Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle">
+            <text x="70" y="102">Combustible</text>
+            <text x="247" y="102">Comburente</text>
+            <text x="160" y="220">Calor</text>
+            <text x="160" y="265">Reacción en cadena</text>
+          </g>
+        </svg>
+        <div class="fire-state">
+          <svg class="fire-state-flame" viewBox="0 0 110 145" aria-hidden="true">
+            <path class="flame-outer" d="M54 7C42 28 45 36 39 51 30 46 27 37 27 31 7 55 5 79 15 103c9 23 29 36 52 36 26 0 45-23 42-50-3-24-19-46-35-59 3 19-5 30-12 32 1-21 1-35-8-55Z"/>
+            <path class="flame-inner" d="M56 67c-16 21-18 29-12 45 5 13 16 19 29 19 15 0 27-13 26-30-2-13-8-24-21-34 3 15-3 21-11 26-1-11-4-17-11-26Z"/>
+          </svg>
+          <strong data-fire-state-label>Fuego presente</strong>
+        </div>
+      </div>
+      <div class="fire-tetra-buttons" role="group" aria-label="Factores del tetraedro">
         <button type="button" data-factor="combustible" aria-pressed="true">Combustible ✓</button>
         <button type="button" data-factor="oxidante" aria-pressed="true">Comburente ✓</button>
         <button type="button" data-factor="calor" aria-pressed="true">Calor ✓</button>
         <button type="button" data-factor="reacción en cadena" aria-pressed="true">Reacción en cadena ✓</button>
       </div>
     </div>
-    <p class="fire-output" data-tetra-output role="status">Los cuatro elementos están presentes.</p>
-    <p class="fire-note">Modelo conceptual: retirar un factor representa su ausencia efectiva. No implica que sea seguro intervenir físicamente sobre un incendio.</p>
+    <p class="fire-output" data-tetra-output role="status">Los cuatro factores están presentes: el modelo representa una combustión sostenida.</p>
+    <p class="fire-note">Modelo conceptual: quitar un factor representa su ausencia efectiva. No es una recomendación para intervenir en un incendio real.</p>
   </section>
   <section class="fire-demo" data-fire-heat data-fire-attach="heat" aria-labelledby="fire-heat-title">
     <h3 id="fire-heat-title">Calculadora: calor y temperatura</h3>
@@ -53,22 +69,39 @@ import FireScienceBehavior from './FireScienceBehavior.astro';
   </section>
   <section class="fire-demo" data-fire-pyro data-fire-attach="pyro" aria-labelledby="fire-pyro-title">
     <h3 id="fire-pyro-title">Secuencia conceptual: de la madera a la llama</h3>
-    <p class="fire-intro">Avanzá las etapas ilustrativas para distinguir el calentamiento, la pirólisis y la combustión. No representan umbrales de temperatura ni tiempos universales.</p>
+    <p class="fire-intro">Elegí una etapa para ver el calentamiento, la pirólisis y la combustión sobre la misma pieza de madera. Las etapas son ilustrativas, no representan tiempos ni temperaturas universales.</p>
     <div class="fire-pyro-viz" data-pyro-visual data-fire-step="0">
-      <svg viewBox="0 0 580 225" role="img" aria-label="Representación de una pieza de madera, gases de pirólisis y una llama que aparece bajo condiciones favorables">
-        <g fill="#fff2da" font-family="Arial,sans-serif" font-size="16"><text x="26" y="35">ENERGÍA TÉRMICA</text><text x="375" y="35">PRODUCTOS GASEOSOS</text></g>
-        <g stroke="#f6af70" stroke-width="5" fill="none"><path d="M60 53v69m-9-9 9 10 9-10M103 53v69m-9-9 9 10 9-10M147 53v69m-9-9 9 10 9-10"/></g>
-        <rect x="36" y="148" width="215" height="45" rx="7" fill="#ac7753"/><path d="M48 161h188M48 176h188" stroke="#644632" stroke-width="3"/>
-        <g class="fire-vapors" stroke="#a5ccc0" stroke-width="5" fill="none" stroke-linecap="round"><path d="M286 192q-27-24 0-52t0-45M329 192q-27-24 0-52t0-45M373 192q-27-24 0-52t0-45"/></g>
-        <g class="fire-flame"><path d="M471 185c-45-38-19-83 0-112 0 36 21 34 25 10 50 55 41 112-18 113-8 0-18-4-7-11Z" fill="#ef7650"/><path d="M484 181c-20-20-8-41 0-59 0 22 21 26 15 48-2 10-8 18-15 11Z" fill="#ffd49a"/></g>
+      <svg viewBox="0 0 580 300" role="img" aria-labelledby="pyro-svg-title pyro-svg-desc">
+        <title id="pyro-svg-title">Secuencia de calentamiento y combustión de madera</title>
+        <desc id="pyro-svg-desc">La madera permanece fija abajo; sobre ella aparecen, según el paso, flechas de calentamiento, vapores y una llama.</desc>
+        <g class="pyro-heat" stroke="#f6b56f" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M213 70v53m-9-11 9 11 9-11M290 70v53m-9-11 9 11 9-11M367 70v53m-9-11 9 11 9-11"/>
+        </g>
+        <g class="pyro-wood">
+          <rect x="170" y="218" width="240" height="47" rx="8" fill="#bd875c"/>
+          <path d="M188 232h204M188 250h204" stroke="#6b4531" stroke-width="4"/>
+        </g>
+        <g class="pyro-vapors" stroke="#acd2c5" stroke-width="5" fill="none" stroke-linecap="round">
+          <path d="M250 218C230 195 266 180 250 157S255 129 256 112"/>
+          <path d="M290 218C270 195 306 180 290 157S295 129 296 112"/>
+          <path d="M330 218C310 195 346 180 330 157S335 129 336 112"/>
+        </g>
+        <g class="pyro-flame">
+          <path d="M291 206c-44-30-34-73-16-104 2 24 15 28 23 13 1-27-1-41 15-68 1 37 26 51 34 77 15 53-11 93-56 82Z" fill="#ef7650"/>
+          <path d="M300 201c-19-17-16-43-5-62 5 13 12 13 17 5 14 24 13 47-12 57Z" fill="#ffd49a"/>
+        </g>
       </svg>
     </div>
-    <div class="fire-field">
-      <label for="fire-pyro-stage">Etapa del esquema: <output data-pyro-name class="fire-stage">Material sin calentar</output></label>
-      <input type="range" id="fire-pyro-stage" min="0" max="4" step="1" value="0" data-pyro-stage />
+    <div class="fire-steps" role="group" aria-label="Seleccionar etapa de la secuencia">
+      <button type="button" data-pyro-step="0" aria-pressed="true">1. Material</button>
+      <button type="button" data-pyro-step="1" aria-pressed="false">2. Calentamiento</button>
+      <button type="button" data-pyro-step="2" aria-pressed="false">3. Pirólisis</button>
+      <button type="button" data-pyro-step="3" aria-pressed="false">4. Ignición</button>
+      <button type="button" data-pyro-step="4" aria-pressed="false">5. Combustión</button>
     </div>
-    <p class="fire-output" data-pyro-description role="status">El material se encuentra a temperatura ambiente.</p>
-    <p class="fire-note">Esquema didáctico, no una simulación cinética de pirólisis. Una fuente de ignición, una mezcla inflamable y oxidante disponible son requisitos para el paso a combustión con llama.</p>
+    <p class="fire-stage-line">Etapa: <strong data-pyro-name>Material sin calentar</strong></p>
+    <p class="fire-output" data-pyro-description role="status">El material se encuentra a temperatura ambiente y no recibe calor en este esquema.</p>
+    <p class="fire-note">Esquema didáctico, no un modelo cinético. La ignición de gases requiere mezcla y oxidante adecuados y condiciones suficientes de energía.</p>
   </section>
 </div>
 <FireScienceBehavior />
