@@ -4,9 +4,11 @@ import type { APIRoute } from 'astro';
 export const GET: APIRoute = async ({ site }) => {
   const base = site || new URL('https://cuartelia.ar/');
   const posts = await getCollection('articulos', ({ data }) => !data.draft);
-  const routes = ['/', '/biblioteca/', '/laboratorio/', '/acerca/', '/privacidad/'];
+  const series = await getCollection('series', ({data}) => !data.draft);
+  const routes = ['/', '/biblioteca/', '/series/', '/laboratorio/', '/acerca/', '/privacidad/'];
   const entries = [
     ...routes.map(route => ({ url: new URL(route, base).href })),
+    ...series.map(item => ({ url: new URL(`/series/${item.id}/`,base).href })),
     ...posts.map(post => ({
       url: new URL(`/articulos/${post.id}/`, base).href,
       updated: (post.data.updated || post.data.date).toISOString().slice(0, 10),

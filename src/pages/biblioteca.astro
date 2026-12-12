@@ -2,12 +2,28 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ArticleCard from '../components/ArticleCard.astro';
+import { path } from '../lib/site';
+import { publishedChapters } from '../lib/series';
 const posts = (await getCollection('articulos', ({data})=>!data.draft)).sort((a,b)=>(a.data.order??99)-(b.data.order??99));
+const series = (await getCollection('series', ({data})=>!data.draft)).sort((a,b)=>a.data.order-b.data.order);
 const topics = [...new Set(posts.map(p=>p.data.category))];
 const audiences = ['Aspirantes','Cadetes','Bomberos','Público general'];
 ---
 <BaseLayout title="Biblioteca" description="Explorá artículos de historia bomberil, fundamentos del fuego y ciencia aplicada. Buscá por tema, público y contenido.">
   <section class="subpage-hero shell"><div class="eyebrow eyebrow--dark"><span class="eyebrow-dot"></span> BIBLIOTECA / CUARTELIA</div><div class="subpage-heading"><div><h1>Biblioteca<br/><em>bomberil.</em></h1><p>Artículos sobre historia, ciencia, organización y formación. Buscá por tema o por público y elegí qué leer.</p></div><div class="subpage-symbol" aria-hidden="true">◆</div></div></section>
+  {series.length > 0 && <section class="shell" aria-label="Series de aprendizaje" style="padding-bottom:2rem">
+    <div class="section-topline"><span class="eyebrow eyebrow--dark">APRENDÉ EN SERIE</span><span class="hairline"></span></div>
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;margin-bottom:1rem">
+      <h2 style="font-size:clamp(2rem,3vw,3rem);margin:0">Series de aprendizaje.</h2>
+      <a href={path('series/')} class="text-link">Explorar todas las series <span>↗</span></a>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:1rem">
+      {series.map(item=><a href={path(`series/${item.id}/`)} style="display:flex;gap:1rem;align-items:center;padding:1rem;background:var(--cream);border:1px solid var(--sand-deep)">
+        {item.data.image && <img src={path(item.data.image)} alt="" loading="lazy" style="width:110px;height:85px;object-fit:cover"/>}
+        <div><strong style="font-size:1.3rem">{item.data.title}</strong><p style="margin:.25rem 0 0;font-size:.8rem;color:var(--ink-soft)">{publishedChapters(item,posts).length} capítulos publicados · Explorar ↗</p></div>
+      </a>)}
+    </div>
+  </section>}
   <section class="shell library-browser" aria-label="Buscador de publicaciones">
     <div class="browser-top"><div><div class="eyebrow eyebrow--dark">EXPLORADOR DE ARTÍCULOS</div><h2>Explorá las publicaciones.</h2></div><div class="total-count"><strong id="results-count">{posts.length}</strong><span id="results-word">publicaciones</span></div></div>
     <div class="browser-controls">

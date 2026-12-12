@@ -1,0 +1,24 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { path } from '../../lib/site';
+import { publishedChapters } from '../../lib/series';
+const series = (await getCollection('series', ({data})=>!data.draft)).sort((a,b)=>a.data.order-b.data.order);
+const posts = await getCollection('articulos',({data})=>!data.draft);
+---
+<BaseLayout title="Series" description="Recorridos de aprendizaje de Cuartelia organizados en capítulos progresivos para bomberos y aspirantes.">
+<section class="shell series-index">
+  <div class="eyebrow eyebrow--dark"><span class="eyebrow-dot"></span> CUARTELIA / SERIES</div>
+  <h1>Aprender, <em>capítulo a capítulo.</em></h1>
+  <p class="series-lead">Explorá recorridos de aprendizaje que reúnen nuestros artículos por tema, con una secuencia clara.</p>
+  <div class="series-cards">
+    {series.map(item=><a href={path(`series/${item.id}/`)} class="series-card">
+      {item.data.image && <img src={path(item.data.image)} alt="" loading="lazy" />}
+      <div><span>SERIE {String(item.data.order).padStart(2,'0')}</span><h2>{item.data.title}</h2><p>{item.data.description}</p><strong>{publishedChapters(item,posts).length} {publishedChapters(item,posts).length===1?'capítulo publicado':'capítulos publicados'} · Explorar ↗</strong></div>
+    </a>)}
+  </div>
+</section>
+</BaseLayout>
+<style>
+.series-index{padding:4rem 0 7rem}.series-index h1{font-size:clamp(2.8rem,5vw,5rem);margin:1.2rem 0}.series-index h1 em{color:var(--rust)}.series-lead{max-width:660px;color:var(--ink-soft);font-size:1.12rem}.series-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:1.5rem;margin-top:3rem}.series-card{border:1px solid var(--sand-deep);background:var(--cream);overflow:hidden}.series-card img{width:100%;height:210px;object-fit:cover;display:block}.series-card>div{padding:1.5rem}.series-card span{font:700 .7rem var(--mono);color:var(--rust-dark)}.series-card h2{font-size:2.15rem;margin:.5rem 0}.series-card p{color:var(--ink-soft)}.series-card strong{font-size:.9rem}
+</style>
