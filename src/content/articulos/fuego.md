@@ -28,9 +28,10 @@ sources:
     url: 'https://www.osha.gov/hazcom/appendix-b'
 ---
 
-Una llama parece sencilla: un combustible se enciende, desprende calor y continúa ardiendo. Sin embargo, detrás de ella ocurren reacciones químicas, intercambios de energía y transformaciones de materiales. Comprender estos procesos es el punto de partida para estudiar el fuego desde la ciencia.
+Una llama parece sencilla: un combustible se enciende, desprende calor y continúa ardiendo. Pero, ¿qué sustancias reaccionan? ¿Por qué hace falta energía para comenzar y cómo puede mantenerse la combustión después?
 
-Para un bombero, estudiar el fuego no significa únicamente aprender a apagarlo. Significa **comprender por qué existe, qué necesita para mantenerse y de qué manera transfiere energía**.
+Vamos a seguir esas preguntas en orden: **qué es el fuego, qué ocurre químicamente, qué necesita para iniciarse y sostenerse, cómo se calientan los materiales y qué productos se generan**. Así cada concepto se apoya en el anterior y puede relacionarse con la formación bomberil.
+
 
 ## ¿Qué es el fuego?
 
@@ -38,7 +39,7 @@ Para un bombero, estudiar el fuego no significa únicamente aprender a apagarlo.
 
 *Ilustración conceptual: los elementos asociados con una combustión con llama. No representa un incendio real.*
 
-Desde la **química**, el fuego es una manifestación de una **combustión**: una reacción de oxidación suficientemente rápida, de carácter exotérmico, que libera energía en forma de calor y habitualmente también luz. La oxidación es una **pérdida de electrones** y ocurre junto a una reducción, que es una **ganancia de electrones**. Por eso la combustión es una reacción de **oxidación-reducción (redox)**. En las combustiones habituales, el oxígeno del aire actúa como agente oxidante.
+Desde la **química**, el fuego es una manifestación de una **combustión**: una reacción de oxidación suficientemente rápida, de carácter exotérmico, que libera energía en forma de calor y habitualmente también luz. En las combustiones habituales, el oxígeno del aire actúa como agente oxidante.
 
 Desde la **física**, el fuego involucra transformaciones y transferencia de energía, calentamiento de materiales, movimiento de fluidos y emisión de radiación. No es un estado de la materia por sí mismo: una llama común es una región de gases calientes donde se producen reacciones químicas y se emite luz.
 
@@ -50,13 +51,17 @@ Desde la **física**, el fuego involucra transformaciones y transferencia de ene
 
 Por eso, puede haber combustión **sin una llama visible**, como sucede en algunas brasas o procesos incandescentes.
 
+Ya tenemos una definición. Ahora hace falta ver **qué cambia dentro de las sustancias** cuando ocurre una combustión.
+
 ## ¿Qué ocurre químicamente cuando algo arde?
 
 En una combustión, las sustancias iniciales —los **reactivos**— se transforman en **productos** y liberan energía. Como ejemplo idealizado, el metano (componente principal del gas natural) puede reaccionar con oxígeno:
 
 **CH₄ + 2 O₂ → CO₂ + 2 H₂O + energía**
 
-### ¿Por qué decimos que es una reacción redox?
+### ¿Por qué se habla de oxidación y reducción?
+
+Al observar esta reacción, podemos preguntarnos **qué cambia en los átomos** cuando el metano y el oxígeno se transforman en nuevos productos. Ahí aparece el concepto de reacción de **oxidación-reducción**, también llamada *redox*: oxidarse implica perder electrones y reducirse, ganarlos. Son dos procesos complementarios.
 
 Una reacción redox comprende dos transformaciones simultáneas: **una sustancia se oxida y otra se reduce**. En la combustión del metano, el carbono del combustible aumenta su número de oxidación (de −4 a +4) y el oxígeno molecular se reduce (de 0 a −2 en los productos). No implica que haya electrones libres circulando por la llama como si fuera un circuito eléctrico: es una manera de describir cómo cambia la distribución electrónica entre las sustancias.
 
@@ -64,7 +69,11 @@ Una reacción redox comprende dos transformaciones simultáneas: **una sustancia
 
 *Ayuda memoria: oxidarse es perder electrones; reducirse es ganarlos. En toda reacción redox suceden ambas cosas.*
 
-La ecuación describe una **combustión completa ideal** del metano. No quiere decir que todos los incendios produzcan exclusivamente dióxido de carbono y agua: los combustibles reales, la mezcla con el aire y la temperatura pueden generar otros productos, incluidos gases tóxicos y partículas.
+La ecuación describe una **combustión completa ideal** del metano. Es un punto de partida: más adelante veremos por qué las condiciones reales pueden generar otros productos, incluidos gases tóxicos y partículas.
+
+Queda una pregunta: si la combustión libera energía, **¿por qué hace falta una fuente de ignición para iniciarla?**
+
+## ¿Cómo se inicia una combustión?
 
 En una reacción exotérmica, el balance energético de la reacción permite liberar energía al entorno. Pero que una reacción libere energía **no significa que comience sola**: habitualmente hace falta superar una barrera inicial, llamada *energía de activación*.
 
@@ -78,9 +87,25 @@ Una fuente de ignición puede aportar la energía necesaria para poner en marcha
 
 **Temperatura de ignición, punto de inflamación y energía de activación no son sinónimos.** El punto de inflamación se utiliza especialmente para caracterizar líquidos que generan vapores inflamables; no describe por sí solo el comportamiento de cualquier material en un incendio.
 
+La fuente de energía inicial no siempre se presenta de la misma manera. **¿Qué diferencia hay entre acercar una chispa y que un material alcance por sí mismo condiciones de ignición?**
+
+### Distintas formas de inicio de la combustión
+
+Hay diferencias entre las expresiones *ignición por una fuente externa*, *autoignición* e *ignición espontánea*:
+
+| Concepto | Qué describe | Ejemplo conceptual |
+| --- | --- | --- |
+| **Ignición por fuente externa** | La combustión comienza con energía aportada por una llama, chispa, arco eléctrico o superficie suficientemente caliente. | Vapores inflamables que se encienden al entrar en contacto con una chispa. |
+| **Autoignición** | Un material inicia la combustión por calentamiento, sin necesitar el contacto directo con una chispa o llama piloto. | Una mezcla combustible que se enciende al alcanzar condiciones térmicas suficientes. |
+| **Ignición espontánea por autocalentamiento** | Procesos internos químicos o biológicos producen calor; si se acumula más rápido de lo que se disipa, pueden alcanzarse condiciones de ignición. | Acumulación de ciertos materiales susceptibles al autocalentamiento. |
+
+**Atención:** *espontánea* no significa «sin causa» y *autoignición* no significa necesariamente «sin aporte externo de calor». Tampoco existe una temperatura de ignición universal: depende del material y de las condiciones de ensayo y exposición.
+
+Una vez iniciada la reacción, **¿qué condiciones deben estar presentes para que continúe?** Ahí entra en juego un modelo didáctico central para bomberos.
+
 ## El triángulo del fuego
 
-El **triángulo del fuego** es un modelo introductorio que reúne tres elementos:
+El **triángulo del fuego** reúne las condiciones necesarias que ya fuimos encontrando en la reacción y su inicio:
 
 1. **Combustible:** el material que participa en la combustión, como madera, telas, combustibles líquidos o gases.
 2. **Comburente:** la sustancia que permite la oxidación. Lo más habitual es el oxígeno del aire, pero existen otros oxidantes.
@@ -100,21 +125,11 @@ Ese cuarto elemento permite entender por qué ciertas sustancias extintoras act�
 
 En ciertos procesos de combustión con llama, agentes específicos pueden interferir en las reacciones de radicales y **disminuir su propagación química**. Ese mecanismo se llama *inhibición química* y es diferente de enfriar un material o de separar el combustible. No todos los agentes extintores funcionan de esa forma ni actúan exclusivamente por un mecanismo.
 
-### Retroalimentación térmica: ¿cómo se sostiene una llama?
-
-Una vez iniciada la combustión, parte de la energía liberada puede regresar al combustible y **favorecer su calentamiento, vaporización o pirólisis**. Esto aporta más material combustible a la zona de reacción. Al mismo tiempo, otra parte de la energía se transfiere al ambiente y se pierde del sistema.
-
-![Esquema de retroalimentación térmica: una fracción de energía calienta el combustible y otra se pierde hacia el entorno](/images/articulos/fuego-retroalimentacion.svg)
-
-*El esquema muestra flujos cualitativos, no valores ni una evolución predeterminada.*
-
-**La continuidad de la combustión depende del balance de energía y de las condiciones químicas.** Si el calor que retorna al combustible no resulta suficiente para sostener los procesos necesarios, la combustión puede debilitarse o cesar. Esto es distinto de la reacción química en cadena: una describe procesos químicos entre especies reactivas; la otra, el intercambio de energía con el combustible.
-
-**Importante:** ni el triángulo ni el tetraedro son fórmulas para predecir el desarrollo de un incendio. Son modelos didácticos. En un incendio real también importan la geometría del lugar, la ventilación, la distribución de materiales y las pérdidas de calor.
+Este mecanismo explica **cómo se mantiene la reacción química en una llama**. Pero falta explicar de dónde proceden los gases que alimentan muchas llamas, incluso cuando lo que vemos es madera u otro sólido.
 
 ## ¿Arde la madera o arden los gases que produce?
 
-Esta pregunta permite entender cómo pueden arder materiales sólidos, incluso cuando no vemos un combustible gaseoso al principio.
+Pensemos en una tabla de madera que empieza a calentarse. Sabemos que necesita combustible, oxidante y energía, pero ¿qué llega realmente a la llama? Esta pregunta conecta el tetraedro con los cambios que experimentan los materiales.
 
 Muchos combustibles sólidos, al calentarse, experimentan **pirólisis**: descomposición química por efecto del calor, que puede generar vapores, gases y residuos carbonosos. Los productos gaseosos combustibles, si encuentran condiciones adecuadas y un oxidante, pueden arder con llama.
 
@@ -126,21 +141,11 @@ En los **líquidos inflamables**, por su parte, lo que normalmente participa en 
 
 No. **Pirólisis no es lo mismo que combustión.** Un material puede descomponerse por calentamiento sin que los productos se inflamen. Que ocurra una ignición depende, entre otras cosas, de la composición, la concentración de gases, la disponibilidad de oxidante y las condiciones térmicas.
 
-## Formas de inicio de la combustión
-
-Hay diferencias entre las expresiones *ignición por una fuente externa*, *autoignición* e *ignición espontánea*:
-
-| Concepto | Qué describe | Ejemplo conceptual |
-| --- | --- | --- |
-| **Ignición por fuente externa** | La combustión comienza con energía aportada por una llama, chispa, arco eléctrico o superficie suficientemente caliente. | Vapores inflamables que se encienden al entrar en contacto con una chispa. |
-| **Autoignición** | Un material inicia la combustión por calentamiento, sin necesitar el contacto directo con una chispa o llama piloto. | Una mezcla combustible que se enciende al alcanzar condiciones térmicas suficientes. |
-| **Ignición espontánea por autocalentamiento** | Procesos internos químicos o biológicos producen calor; si se acumula más rápido de lo que se disipa, pueden alcanzarse condiciones de ignición. | Acumulación de ciertos materiales susceptibles al autocalentamiento. |
-
-**Atención:** *espontánea* no significa «sin causa» y *autoignición* no significa necesariamente «sin aporte externo de calor». Tampoco existe una temperatura de ignición universal: depende del material y de las condiciones de ensayo y exposición.
+La pirólisis necesita energía térmica, igual que la vaporización de muchos líquidos. **Antes de hablar de cómo la llama puede aportar esa energía al combustible, conviene distinguir dos palabras que solemos mezclar: calor y temperatura.**
 
 ## Calor y temperatura: una diferencia fundamental
 
-Aunque suelen utilizarse como sinónimos, **calor** y **temperatura** no describen lo mismo:
+Al estudiar el calentamiento de un combustible solemos hablar indistintamente de calor y temperatura. Pero **calor** y **temperatura** no describen lo mismo:
 
 - **Temperatura:** una magnitud que caracteriza el estado térmico de un sistema.
 - **Calor:** energía transferida entre sistemas debido a una diferencia de temperatura.
@@ -149,7 +154,9 @@ Dos objetos pueden estar a la misma temperatura y tener distinta energía intern
 
 Para el trabajo bomberil esto importa porque **la temperatura aislada no describe toda la exposición térmica**. También importan el tiempo de exposición y el flujo de calor recibido.
 
-## Tres formas de transferir calor
+Si el calor es energía que se transfiere, necesitamos saber **por dónde se mueve esa energía desde una fuente caliente hasta otro material**.
+
+## ¿Cómo se transfiere el calor?
 
 ### Conducción
 
@@ -169,23 +176,45 @@ Es la transferencia de energía mediante **ondas electromagnéticas**. No necesi
 
 *Tres mecanismos distintos para transferir energía térmica. La ilustración no está a escala.*
 
-## Humo: qué es y qué puede contener
+Conducción, convección y radiación también participan **después** de la ignición. Parte de la energía liberada puede alcanzar nuevamente el combustible. Ese retorno conecta los mecanismos de transferencia con la continuidad de la combustión.
 
-El **humo** es una mezcla variable de partículas sólidas y líquidas suspendidas en gases; puede contener vapores y productos de combustión, muchos de ellos peligrosos. Su composición cambia según el material que arde, la disponibilidad de oxidante y las condiciones de combustión.
+## Retroalimentación térmica: ¿cómo puede mantenerse el aporte de combustible?
 
-No hay que confundir **humo con vapor de agua puro**: una nube visible puede incluir gotitas condensadas, pero eso no permite deducir que la atmósfera sea inocua. En el humo pueden existir partículas finas, monóxido de carbono, gases irritantes y sustancias no quemadas. **Ni el color ni la densidad visual identifican por sí solos su composición.**
+El tetraedro explicaba las **reacciones químicas en cadena**. Ahora que conocemos la pirólisis y la transferencia de calor, podemos entender otro proceso diferente: la **retroalimentación térmica**.
+
+Una vez iniciada la combustión, parte de la energía liberada puede regresar al combustible y **favorecer su calentamiento, vaporización o pirólisis**. Esto aporta más material combustible a la zona de reacción. Al mismo tiempo, otra parte de la energía se transfiere al ambiente y se pierde del sistema.
+
+![Esquema de retroalimentación térmica: una fracción de energía calienta el combustible y otra se pierde hacia el entorno](/images/articulos/fuego-retroalimentacion.svg)
+
+*El esquema muestra flujos cualitativos, no valores ni una evolución predeterminada.*
+
+**La continuidad de la combustión depende del balance de energía y de las condiciones químicas.** Si el calor que retorna al combustible no resulta suficiente para sostener los procesos necesarios, la combustión puede debilitarse o cesar. Esto es distinto de la reacción química en cadena: una describe procesos químicos entre especies reactivas; la otra, el intercambio de energía con el combustible.
+
+**Una aclaración:** el triángulo y el tetraedro son modelos didácticos para comprender la combustión; no son fórmulas capaces de describir por sí solas el comportamiento de un incendio.
+
+La combustión sostenida transforma el material. **¿Qué productos aparecen al final de esa transformación?** Depende de cómo se desarrolle la reacción.
 
 ## Combustión completa e incompleta: ¿qué cambia?
 
-En el ejemplo del metano presentamos una reacción **ideal de combustión completa**, con suficiente oxidante y mezcla adecuada. Cuando estas condiciones no se cumplen, pueden aparecer **productos de combustión incompleta**, como monóxido de carbono (CO), hollín y otros compuestos.
+Retomemos la ecuación del metano que vimos al comienzo. Era un ejemplo **ideal de combustión completa**, con suficiente oxidante y una mezcla adecuada. Cuando estas condiciones no se cumplen, pueden aparecer **productos de combustión incompleta**, como monóxido de carbono (CO), hollín y otros compuestos.
 
 El **CO es tóxico y no se identifica por su olor**. La mezcla y el combustible utilizado determinan qué productos pueden formarse; no existe un único resultado aplicable a toda combustión.
 
 Esta diferencia importa en la formación bomberil porque recuerda que los productos de combustión pueden ser peligrosos incluso cuando la llama es pequeña o deja de ser visible. La evaluación de atmósferas peligrosas requiere equipos y procedimientos apropiados.
 
+Algunos de los productos quedan suspendidos en gases y pueden percibirse como una nube. **Esto nos lleva a preguntarnos qué es el humo y qué información ofrece su apariencia.**
+
+## Humo: qué es y qué puede contener
+
+Después de diferenciar combustión completa e incompleta, podemos entender mejor sus productos visibles. El **humo** es una mezcla variable de partículas sólidas y líquidas suspendidas en gases; puede contener vapores y productos de combustión, muchos de ellos peligrosos. Su composición cambia según el material que arde, la disponibilidad de oxidante y las condiciones de combustión.
+
+No hay que confundir **humo con vapor de agua puro**: una nube visible puede incluir gotitas condensadas, pero eso no permite deducir que la atmósfera sea inocua. En el humo pueden existir partículas finas, monóxido de carbono, gases irritantes y sustancias no quemadas. **Ni el color ni la densidad visual identifican por sí solos su composición.**
+
+Humo y llama no son lo mismo. **¿Qué observamos cuando una llama emite luz, y hasta dónde podemos interpretar su color?**
+
 ## La llama: luz y reacción química
 
-Una **llama** es la región donde ocurre combustión principalmente en fase gaseosa y se libera energía, a menudo con emisión luminosa visible. Su presencia indica combustión con llama, pero su ausencia **no descarta combustión incandescente**, como en algunas brasas.
+Al comienzo distinguimos fuego, combustión y llama. Ahora podemos retomar esta última con más información: una **llama** es la región donde ocurre combustión principalmente en fase gaseosa y se libera energía, a menudo con emisión luminosa visible. Su presencia indica combustión con llama, pero su ausencia **no descarta combustión incandescente**, como en algunas brasas.
 
 ### ¿Por qué el color de una llama puede cambiar?
 
@@ -193,13 +222,11 @@ Las llamas pueden emitir luz por distintos mecanismos, entre ellos la emisión d
 
 Una llama azul no garantiza que toda la combustión sea completa, ni una llama amarilla indica por sí sola una temperatura exacta. **El color, por sí mismo, no sirve como termómetro ni como indicador suficiente de seguridad.**
 
-## De la ciencia a la formación bomberil
-
-La química permite identificar qué reacciona; la física explica cómo se transforma y transfiere la energía. Juntas, estas disciplinas ayudan a comprender los principios de enfriamiento, separación del combustible, disminución del oxidante e inhibición de la reacción en cadena, sin confundir esos conceptos con una indicación operativa.
+Si conocer la apariencia de la llama no alcanza para interpretar todo el proceso, ¿qué podemos hacer con los conocimientos ya reunidos? Podemos comprender **por qué distintos mecanismos consiguen interrumpir la combustión**.
 
 ## ¿Qué relación tiene todo esto con la extinción?
 
-Los fundamentos del tetraedro permiten comprender diferentes **mecanismos generales de extinción**:
+Después de conocer la reacción, el combustible, la energía y los productos, podemos entender por qué un fuego puede dejar de mantenerse. El tetraedro permite agrupar cuatro **mecanismos generales de extinción**:
 
 - **Enfriamiento:** retirar energía térmica, como ocurre en muchos usos del agua.
 - **Separación o aislamiento del combustible:** impedir que el combustible entre en contacto con la zona de reacción o reducir su disponibilidad.
@@ -210,7 +237,7 @@ En la práctica, **un agente extintor puede actuar por más de un mecanismo**. L
 
 ## ¿Qué debería llevarse un bombero de este artículo?
 
-Antes de memorizar definiciones, conviene hacerse algunas preguntas cuando estudiamos el fuego:
+En lugar de recordar definiciones aisladas, conviene relacionar lo que aprendimos a través de estas preguntas:
 
 1. **¿Qué combustible está involucrado y cómo se transforma al calentarse?**
 2. **¿De dónde recibe energía y cómo se transfiere a otros materiales?**
@@ -218,12 +245,13 @@ Antes de memorizar definiciones, conviene hacerse algunas preguntas cuando estud
 4. **¿Qué productos puede liberar la combustión, incluso cuando es incompleta?**
 5. **¿Qué nos explica el color de una llama y qué no podemos deducir únicamente al verla?**
 
-La idea central es sencilla: **el fuego es un proceso químico acompañado de fenómenos físicos de transferencia de energía**. Entender sus componentes y límites es una base para la formación bomberil.
+Estas preguntas unen la química con los fenómenos físicos: **el fuego no es una colección de definiciones, sino un proceso en el que cada condición influye sobre las demás**.
+
 
 ---
 
 ### En síntesis
 
-La combustión reúne transformaciones químicas, transferencia de energía y cambios en los materiales. Reconocer la diferencia entre oxidación, reacción en cadena, retroalimentación térmica, pirólisis, ignición y productos de combustión ayuda a interpretar con mayor claridad los fundamentos del fuego.
+Al finalizar el recorrido podemos conectar las piezas: la combustión transforma sustancias y libera energía. **La reacción redox describe el cambio químico; el tetraedro resume las condiciones de la combustión con llama; la pirólisis ayuda a explicar el origen de gases combustibles; y la retroalimentación térmica muestra cómo parte del calor puede favorecer que siga llegando combustible a la reacción.** Los productos de combustión, el humo y la luz de la llama son manifestaciones del mismo proceso.
 
 *Contenido educativo. No reemplaza el entrenamiento práctico supervisado, los protocolos operativos ni la evaluación de riesgos en una emergencia.*
