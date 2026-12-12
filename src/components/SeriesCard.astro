@@ -1,6 +1,6 @@
 ---
 import type { CollectionEntry } from 'astro:content';
-import { path } from '../lib/site';
+import { path, formattedDate } from '../lib/site';
 import type { ArticleEntry } from '../lib/series';
 interface Props { series: CollectionEntry<'series'>; chapters: ArticleEntry[]; index?: number }
 const { series, chapters, index=0 } = Astro.props;
@@ -19,7 +19,7 @@ const count=chapters.length;
     <div class="card-metadata"><span class="pill pill-dark">Serie</span><span>{count} {count === 1 ? 'capítulo publicado' : 'capítulos publicados'}</span></div>
     <h3><a href={href}>Serie: {series.data.title}</a></h3>
     <p>{series.data.description}</p>
-    <div class="card-bottom"><span>LECTURA POR CAPÍTULOS</span><a aria-label={`Explorar serie: ${series.data.title}`} href={href} class="card-arrow">↗</a></div>
+    <div class="card-bottom"><time datetime={series.data.date.toISOString()}>{formattedDate(series.data.date)}</time><a aria-label={`Explorar serie: ${series.data.title}`} href={href} class="card-arrow">↗</a></div>
   </div>
 </article>
 <style>
