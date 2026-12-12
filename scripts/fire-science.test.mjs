@@ -87,3 +87,33 @@ test('los diagramas de redox y retroalimentación son accesibles y no ejecutan s
 test('cierre del capítulo uno sin comentarios sobre planificación editorial',()=>{
   assert.doesNotMatch(article,/En otras entregas desarrollaremos|próximo capítulo|artículo futuro|serie propia/i);
 });
+
+test('capítulo 1 mantiene progresión de conceptos sin saltos de contexto',()=>{
+ const titles=[
+   '¿Qué es el fuego?',
+   '¿Qué ocurre químicamente cuando algo arde?',
+   '¿Cómo se inicia una combustión?',
+   'El triángulo del fuego',
+   'El tetraedro del fuego: una reacción que se mantiene',
+   '¿Arde la madera o arden los gases que produce?',
+   'Calor y temperatura: una diferencia fundamental',
+   '¿Cómo se transfiere el calor?',
+   'Retroalimentación térmica: ¿cómo puede mantenerse el aporte de combustible?',
+   'Combustión completa e incompleta: ¿qué cambia?',
+   'Humo: qué es y qué puede contener',
+   'La llama: luz y reacción química',
+   '¿Qué relación tiene todo esto con la extinción?'
+ ];
+ let previous=-1;
+ for(const title of titles){
+   const index=article.indexOf('## '+title);
+   assert.ok(index>previous, 'Sección fuera de orden o ausente: '+title);
+   previous=index;
+ }
+ assert.match(article,/¿qué cambia dentro de las sustancias/i);
+ assert.match(article,/¿por qué hace falta una fuente de ignición/i);
+ assert.match(article,/antes de hablar de cómo la llama puede aportar/i);
+ assert.match(article,/¿qué productos aparecen al final/i);
+ assert.match(article,/Esto nos lleva a preguntarnos qué es el humo/i);
+ assert.match(article,/reacción redox describe el cambio químico/i);
+});
