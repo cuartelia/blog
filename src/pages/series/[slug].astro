@@ -1,0 +1,32 @@
+---
+import { getCollection, render, type CollectionEntry } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { path } from '../../lib/site';
+import { publishedChapters } from '../../lib/series';
+export async function getStaticPaths(){
+  const series=await getCollection('series',({data})=>!data.draft);
+  return series.map(item=>({params:{slug:item.id},props:{item}}));
+}
+interface Props {item: CollectionEntry<'series'>}
+const {item}=Astro.props;
+const {Content}=await render(item);
+const posts=await getCollection('articulos',({data})=>!data.draft);
+const chapters=publishedChapters(item,posts);
+---
+<BaseLayout title={`Serie ${item.data.title}`} description={item.data.description}>
+  <section class="shell series-page">
+    <nav class="series-crumb" aria-label="Ruta de navegación"><a href={path('biblioteca/')}>Biblioteca</a> / <a href={path('series/')}>Series</a> / {item.data.title}</nav>
+    <div class="series-hero">
+      <div><span class="eyebrow eyebrow--dark">RECORRIDO DE APRENDIZAJE · SERIE {String(item.data.order).padStart(2,'0')}</span><h1>{item.data.title}</h1><p>{item.data.description}</p><span class="series-count">{chapters.length} {chapters.length===1?'capítulo disponible':'capítulos disponibles'}</span></div>
+      {item.data.image && <img src={path(item.data.image)} alt={`Portada de la serie ${item.data.title}`}/>}
+    </div>
+    <div class="series-about"><Content /></div>
+    <h2>Capítulos publicados</h2>
+    {chapters.length ? <ol class="series-chapters">{chapters.map(chapter=><li><a href={path(`articulos/${chapter.id}/`)}><span>{String(chapter.data.chapter).padStart(2,'0')}</span><div><h3>{chapter.data.title}</h3><p>{chapter.data.description}</p><small>{chapter.data.readingMinutes} min de lectura</small></div><b aria-hidden="true">↗</b></a></li>)}</ol> : <p>Aún no hay capítulos publicados. Volvé a consultar más adelante.</p>}
+    <p class="series-upcoming">Esta serie seguirá creciendo. Los capítulos futuros aparecerán aquí cuando estén publicados.</p>
+    <a class="series-back" href={path('series/')}>← Ver todas las series</a>
+  </section>
+</BaseLayout>
+<style>
+.series-page{padding:2.5rem 0 7rem}.series-crumb{font-size:.82rem;color:var(--ink-soft);margin-bottom:2.5rem}.series-crumb a{text-decoration:underline}.series-hero{display:grid;grid-template-columns:1fr minmax(0,380px);gap:3rem;align-items:center;padding:2rem 0 3rem;border-bottom:1px solid var(--sand-deep)}.series-hero h1{font-size:clamp(4rem,8vw,7rem);margin:.6rem 0}.series-hero p{color:var(--ink-soft);font-size:1.18rem;max-width:680px}.series-hero img{width:100%;border-radius:8px}.series-count{font:.8rem var(--mono);color:var(--rust-dark)}.series-about{max-width:780px;margin:2rem 0;color:var(--ink-soft);font-size:1.05rem}.series-page>h2{font-size:2.5rem;margin:3rem 0 1.5rem}.series-chapters{list-style:none;padding:0;margin:0;display:grid;gap:1rem}.series-chapters a{display:flex;gap:1.5rem;align-items:flex-start;padding:1.5rem;background:var(--cream);border:1px solid var(--sand-deep)}.series-chapters a>span{font:700 1.35rem var(--mono);color:var(--rust-dark)}.series-chapters a>div{flex:1}.series-chapters h3{font-size:1.4rem;margin:0 0 .6rem}.series-chapters p{margin:0 0 .6rem;color:var(--ink-soft)}.series-chapters small{color:var(--muted)}.series-upcoming{margin-top:1.5rem;color:var(--ink-soft);font-style:italic}.series-back{display:inline-block;margin-top:2rem;text-decoration:underline;font-weight:700}@media(max-width:700px){.series-hero{grid-template-columns:1fr}.series-hero img{max-height:260px;object-fit:cover}}
+</style>
