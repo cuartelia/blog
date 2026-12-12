@@ -3,6 +3,8 @@ title: 'Fuego: la ciencia detrás de las llamas'
 description: 'Qué es el fuego desde la química y la física, cómo se inicia y se sostiene una combustión y por qué estos fundamentos importan en el trabajo bomberil.'
 date: 2026-11-22
 category: Fundamentos
+series: fuego
+chapter: 1
 audience: [Aspirantes, Cadetes, Bomberos, Público general]
 readingMinutes: 11
 simulators: []
