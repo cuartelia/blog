@@ -2,36 +2,49 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ArticleCard from '../components/ArticleCard.astro';
+import SeriesCard from '../components/SeriesCard.astro';
 import { path } from '../lib/site';
 import { publishedChapters } from '../lib/series';
 const posts = (await getCollection('articulos', ({data})=>!data.draft)).sort((a,b)=>(a.data.order??99)-(b.data.order??99));
 const series = (await getCollection('series', ({data})=>!data.draft)).sort((a,b)=>a.data.order-b.data.order);
+// La serie es una publicación contenedora: sus capítulos se exploran dentro de ella.
+// El buscador incluye también los títulos de esos capítulos, sin crear tarjetas duplicadas.
+const entries = [
+  ...series.map(item => ({ kind: 'series' as const, item, chapters: publishedChapters(item, posts), order: item.data.order })),
+  ...posts.filter(item => !item.data.series || !series.some(group => group.id === item.data.series))
+    .map(item => ({ kind: 'article' as const, item, chapters: [], order: item.data.order ?? 99 })),
+].sort((a,b) => a.order-b.order || a.item.id.localeCompare(b.item.id));
 const topics = [...new Set(posts.map(p=>p.data.category))];
 const audiences = ['Aspirantes','Cadetes','Bomberos','Público general'];
 ---
 <BaseLayout title="Biblioteca" description="Explorá artículos de historia bomberil, fundamentos del fuego y ciencia aplicada. Buscá por tema, público y contenido.">
   <section class="subpage-hero shell"><div class="eyebrow eyebrow--dark"><span class="eyebrow-dot"></span> BIBLIOTECA / CUARTELIA</div><div class="subpage-heading"><div><h1>Biblioteca<br/><em>bomberil.</em></h1><p>Artículos sobre historia, ciencia, organización y formación. Buscá por tema o por público y elegí qué leer.</p></div><div class="subpage-symbol" aria-hidden="true">◆</div></div></section>
-  {series.length > 0 && <section class="shell" aria-label="Series de aprendizaje" style="padding-bottom:2rem">
-    <div class="section-topline"><span class="eyebrow eyebrow--dark">APRENDÉ EN SERIE</span><span class="hairline"></span></div>
-    <div style="display:flex;align-items:center;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;margin-bottom:1rem">
-      <h2 style="font-size:clamp(2rem,3vw,3rem);margin:0">Series de aprendizaje.</h2>
-      <a href={path('series/')} class="text-link">Explorar todas las series <span>↗</span></a>
-    </div>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:1rem">
-      {series.map(item=><a href={path(`series/${item.id}/`)} style="display:flex;gap:1rem;align-items:center;padding:1rem;background:var(--cream);border:1px solid var(--sand-deep)">
-        {item.data.image && <img src={path(item.data.image)} alt="" loading="lazy" style="width:110px;height:85px;object-fit:cover"/>}
-        <div><strong style="font-size:1.3rem">{item.data.title}</strong><p style="margin:.25rem 0 0;font-size:.8rem;color:var(--ink-soft)">{publishedChapters(item,posts).length} capítulos publicados · Explorar ↗</p></div>
-      </a>)}
-    </div>
-  </section>}
   <section class="shell library-browser" aria-label="Buscador de publicaciones">
-    <div class="browser-top"><div><div class="eyebrow eyebrow--dark">EXPLORADOR DE ARTÍCULOS</div><h2>Explorá las publicaciones.</h2></div><div class="total-count"><strong id="results-count">{posts.length}</strong><span id="results-word">publicaciones</span></div></div>
+    <div class="browser-top"><div><div class="eyebrow eyebrow--dark">EXPLORADOR DE PUBLICACIONES</div><h2>Explorá las publicaciones.</h2></div><div class="total-count"><strong id="results-count">{entries.length}</strong><span id="results-word">publicaciones</span></div></div>
     <div class="browser-controls">
-      <label class="search-field"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8"/><path d="m16.5 16.5 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="sr-only">Buscar en los artículos</span><input id="article-search" type="search" placeholder="Buscar por título, concepto o palabra..." autocomplete="off"/><kbd>/</kbd></label>
+      <label class="search-field"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8"/><path d="m16.5 16.5 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="sr-only">Buscar en la biblioteca</span><input id="article-search" type="search" placeholder="Buscar por título, concepto o palabra..." autocomplete="off"/><kbd>/</kbd></label>
       <div class="select-fields"><label>Temática<select id="topic-filter"><option value="">Todas las temáticas</option>{topics.map(topic=><option value={topic}>{topic}</option>)}</select></label><label>Para quién<select id="audience-filter"><option value="">Todos los públicos</option>{audiences.map(audience=><option value={audience}>{audience}</option>)}</select></label></div>
     </div>
     <div class="browser-toolbar"><div class="filter-shortcuts" role="group" aria-label="Filtrar por tema"><button type="button" class="filter-pill active" data-topic="" aria-pressed="true">Todo</button>{topics.map(topic=><button type="button" class="filter-pill" data-topic={topic} aria-pressed="false">{topic}</button>)}</div><button id="reset-filters" class="clear-filters" type="button">Limpiar filtros ↺</button></div>
-    <div id="library-results" class="article-grid article-grid--library" aria-live="polite">{posts.map((post,i)=><div class="filterable-card" data-search={`${post.data.title} ${post.data.description} ${post.data.category} ${post.data.audience.join(' ')}`.toLocaleLowerCase('es-AR')} data-category={post.data.category} data-audience={post.data.audience.join('|')} data-href={`${import.meta.env.BASE_URL}articulos/${post.id}/`}><ArticleCard post={post} index={i} /></div>)}</div>
+    <div id="library-results" class="article-grid article-grid--library" aria-live="polite">
+      {entries.map((entry,i) => entry.kind === 'series'
+        ? <div class="filterable-card"
+            data-kind="serie"
+            data-search={[`serie ${entry.item.data.title}`,entry.item.data.description,...entry.chapters.flatMap(chapter=>[chapter.data.title,chapter.data.description,chapter.data.category,...chapter.data.audience])].join(' ').toLocaleLowerCase('es-AR')}
+            data-category={entry.chapters.map(chapter=>chapter.data.category).join('|')}
+            data-audience={[...new Set(entry.chapters.flatMap(chapter=>chapter.data.audience))].join('|')}
+            data-href={path(`series/${entry.item.id}/`)}>
+            <SeriesCard series={entry.item} chapters={entry.chapters} index={i} />
+          </div>
+        : <div class="filterable-card"
+            data-kind="articulo"
+            data-search={`${entry.item.data.title} ${entry.item.data.description} ${entry.item.data.category} ${entry.item.data.audience.join(' ')}`.toLocaleLowerCase('es-AR')}
+            data-category={entry.item.data.category}
+            data-audience={entry.item.data.audience.join('|')}
+            data-href={path(`articulos/${entry.item.id}/`)}>
+            <ArticleCard post={entry.item} index={i} />
+          </div>)}
+    </div>
     <div id="library-empty" class="empty-state" hidden><span class="empty-sigil">⌕</span><h3>No encontramos coincidencias.</h3><p>Probá con otro término o modificá los filtros.</p><button id="empty-reset" class="button button-dark" type="button">Mostrar todas las publicaciones ↗</button></div>
     <div class="library-bottom"><span>ARTÍCULOS PARA CONSULTAR Y PROFUNDIZAR</span><span>CUARTELIA · ARCHIVO ABIERTO</span></div>
   </section>
@@ -76,7 +89,7 @@ const audiences = ['Aspirantes','Cadetes','Bomberos','Público general'];
     cards.forEach(card=>{
       const localMatch=card.dataset.search?.includes(query) ?? false;
       const textMatch=!query || localMatch || (hits?.has(normalize(card.dataset.href || '')) ?? false);
-      const matches = textMatch && (!category||card.dataset.category===category) && (!audience||card.dataset.audience?.split('|').includes(audience));
+      const matches = textMatch && (!category||card.dataset.category?.split('|').includes(category)) && (!audience||card.dataset.audience?.split('|').includes(audience));
       card.hidden=!matches;
       if(matches)visible++;
     });

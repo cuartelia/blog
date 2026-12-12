@@ -49,10 +49,26 @@ test('navegación editorial, rutas y visibilidad de capítulos',()=>{
  assert.match(seriesPage,/getStaticPaths/);
  assert.match(seriesPage,/publishedChapters/);
  assert.match(index,/getCollection\('series'/);
- assert.match(library,/Series de aprendizaje/);
+ assert.match(library,/SeriesCard/);
+ assert.match(library,/const entries =/);
+ assert.match(library,/data-kind="serie"/);
  assert.match(sitemap,/\/series\//);
  assert.match(navigation,/rel="next"/);
  assert.match(navigation,/rel="prev"/);
  assert.match(helper,/!post\.data\.draft/);
  assert.match(seriesPage,/\!data\.draft/);
+});
+
+test('la Biblioteca muestra una tarjeta por serie dentro del mismo catálogo',()=>{
+ const library=read('src/pages/biblioteca.astro');
+ const card=read('src/components/SeriesCard.astro');
+ assert.match(library,/posts\.filter\(item => !item\.data\.series/);
+ assert.match(library,/publishedChapters\(item, posts\)/);
+ assert.match(library,/data-href=\{path\(`series\//);
+ assert.match(library,/entry\.chapters\.flatMap/);
+ assert.match(library,/card\.dataset\.category\?\.split\('\|'\)/);
+ assert.match(card,/class="article-card article-card--fire article-card--series"/);
+ assert.match(card,/Serie: \{series\.data\.title\}/);
+ assert.match(card,/capítulo publicado/);
+ assert.doesNotMatch(library,/APRENDÉ EN SERIE/);
 });
