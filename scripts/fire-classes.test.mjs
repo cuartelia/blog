@@ -36,6 +36,16 @@ test('dispone de imagen de portada y apoyos científicos accesibles',()=>{
 
 test('evita convertir el capítulo en un manual de hidráulica o extintores',()=>{
   assert.doesNotMatch(article,/^## (Hidráulica|Extintores portátiles|Presión del agua)/mi);
-  assert.match(article,/serie propia/);
-  assert.match(article,/siguiente bloque de estudio sobre extintores/);
+  assert.match(article,/Ayuda memoria: ejemplos de clasificación/);
+  assert.doesNotMatch(article,/artículo futuro|serie propia|Más adelante podemos|siguiente bloque de estudio|En el primer capítulo estudiamos/);
+  assert.doesNotMatch(article,/Poné a prueba la clasificación|respondé mentalmente/);
+  assert.match(article,/Identificar antes de actuar/i);
+});
+
+test('diagrama de extinción usa señales reconocibles de separación e inhibición',()=>{
+  const svg=read('public/images/articulos/clases-fuego-mecanismos.svg');
+  assert.match(svg,/Cuatro mecanismos generales de extinción/);
+  assert.match(svg,/Llama y combustible separados por una barrera física/);
+  assert.match(svg,/Reacciones encadenadas representadas por enlaces/);
+  assert.doesNotMatch(svg,/Cuatro mecanismos, distintos efectos/);
 });
