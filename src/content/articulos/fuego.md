@@ -30,7 +30,7 @@ sources:
 
 Una llama parece sencilla: un combustible se enciende, desprende calor y continúa ardiendo. Sin embargo, detrás de ella ocurren reacciones químicas, intercambios de energía y transformaciones de materiales. Comprender estos procesos es el punto de partida para estudiar el fuego desde la ciencia.
 
-Para un bombero, estudiar el fuego no significa únicamente aprender a apagarlo. Significa **comprender por qué existe, qué necesita para mantenerse y de qué manera transfiere energía**. La dinámica de un incendio será tema de una publicación aparte.
+Para un bombero, estudiar el fuego no significa únicamente aprender a apagarlo. Significa **comprender por qué existe, qué necesita para mantenerse y de qué manera transfiere energía**.
 
 ## ¿Qué es el fuego?
 
