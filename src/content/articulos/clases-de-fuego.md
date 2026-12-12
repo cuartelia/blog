@@ -13,7 +13,7 @@ draft: false
 order: 3
 sources:
   - label: 'Argentina — Decreto 351/79, artículo 176: clasificación A, B, C y D'
-    url: 'https://www.enre.gov.ar/web/bibliotd.nsf/%28%24IDWeb%29/98DDB0B2A62BEB03256977005D133B'
+    url: 'https://www.enre.gov.ar/web/bibliotd.nsf/%28%24IDWeb%29/98DDB0B2A62B0EBB03256977005D133B'
   - label: 'Superintendencia de Riesgos del Trabajo — Manual de prevención de incendios'
     url: 'https://publicaciones.srt.gob.ar/Publicaciones%20Ext/C004.pdf'
   - label: 'Ministerio de Salud de Buenos Aires — Manual teórico-práctico de extintores manuales'
