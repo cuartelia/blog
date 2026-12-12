@@ -22,6 +22,8 @@ sources:
     url: 'https://www.nfpa.org/education-and-research/fire-protection-systems/comprehensive-guide-to-portable-fire-extinguishers'
   - label: 'OSHA — Extintores: clases de riesgo y agentes'
     url: 'https://www.osha.gov/etools/evacuation-plans-procedures/emergency-standards/portable-extinguishers/about'
+  - label: 'IRAM — Información sobre mantenimiento y normas de extintores'
+    url: 'https://www.iram.org.ar/novedades/seguridad-en-extintores/'
 ---
 
 Un trozo de madera, una pérdida de gas, una instalación eléctrica energizada y una freidora con aceite pueden presentar llamas. Sin embargo, **no estamos ante el mismo tipo de riesgo**. La forma de clasificar el fuego nos ayuda a comprender las diferencias y a evitar una idea peligrosa: que existe un único método de extinción válido para cualquier combustible.
@@ -42,7 +44,7 @@ La clasificación **no reemplaza la evaluación de riesgos**. La presencia de el
 
 ## La clasificación que utilizamos en Argentina
 
-El **artículo 176 del Decreto 351/79**, reglamentario de la Ley de Higiene y Seguridad en el Trabajo, contempla las clases **A, B, C y D**. En la documentación técnica actual también se utiliza la **clase K**, para aceites y grasas de cocción, que aparece en manuales de seguridad y en el ámbito de equipos extintores.
+El **artículo 176 del Decreto 351/79**, reglamentario de la Ley de Higiene y Seguridad en el Trabajo, contempla las clases **A, B, C y D**. El *Manual de Fuego — Primer Nivel, Módulo 1* de la **Federación Santafesina de Asociaciones de Bomberos Voluntarios** (edición 2019/2020, págs. 36–37) utiliza estas categorías e incorpora la clase K al explicar los riesgos de aceites y grasas de cocina. En la documentación técnica actual también se utiliza la **clase K**, para aceites y grasas de cocción, que aparece en manuales de seguridad y en el ámbito de equipos extintores.
 
 | Clase | Qué identifica | Ejemplos |
 | --- | --- | --- |
@@ -54,13 +56,21 @@ El **artículo 176 del Decreto 351/79**, reglamentario de la Ley de Higiene y Se
 
 **Una aclaración importante:** la denominación de algunas clases cambia entre países. Por ejemplo, ciertos sistemas europeos asignan la **clase C a gases combustibles** y utilizan la **clase F para aceites de cocina**. Este capítulo adopta la clasificación **A, B, C, D y K** que se encuentra en materiales técnicos usados en Argentina; no deben mezclarse letras de sistemas distintos sin indicar cuál se utiliza.
 
+### Cómo reconocer los símbolos
+
+El manual santafesino ilustra una identificación tradicional: **A** dentro de un triángulo verde, **B** en un cuadrado rojo, **C** en un círculo azul y **D** en una estrella amarilla (pág. 36). Es una ayuda visual para estudiar, **no un reemplazo de la rotulación y las certificaciones de cada extintor**. La clase K se identifica aparte.
+
+![Símbolos didácticos para las clases A, B, C, D y K](/images/articulos/clases-fuego-simbolos.svg)
+
+*Referencia visual de estudio; no sustituye el marcado normativo y las clases indicadas en cada equipo.*
+
 ![Diagrama de clasificación según el material combustible y el riesgo eléctrico](/images/articulos/clases-fuego-clasificacion.svg)
 
 *Primero identificamos el material combustible. La electricidad energizada agrega una condición particular que requiere atención específica.*
 
 ## Clase A: sólidos comunes que pueden formar brasas
 
-La clase A comprende combustibles sólidos ordinarios, como **madera, papel, cartón, telas y muchos otros materiales de uso habitual**.
+La clase A comprende combustibles sólidos ordinarios, como **madera, papel, cartón, algodón, telas, caucho y ciertos plásticos**. No todos los plásticos se comportan igual, por lo que la clasificación debe atender al material efectivo.
 
 Cuando se calientan, muchos de estos materiales liberan gases mediante procesos como la pirólisis. La combustión puede ocurrir con llama y también persistir como **incandescencia o brasas** dentro del material.
 
@@ -70,7 +80,7 @@ Ese detalle explica una diferencia fundamental: **que la llama desaparezca no si
 
 ## Clase B: líquidos y gases combustibles
 
-En la clase B encontramos líquidos inflamables o combustibles, como **nafta, alcoholes, solventes y pinturas a base de solventes**, además de gases inflamables como **GLP y gas natural**.
+En la clase B encontramos líquidos inflamables o combustibles, como **nafta, alcoholes, solventes y pinturas a base de solventes**, además de gases inflamables como **GLP y gas natural**. El manual provincial también coloca aquí a los combustibles gaseosos (pág. 36).
 
 En los líquidos, la combustión con llama se desarrolla normalmente en los **vapores** que se mezclan con el oxidante. En los gases combustibles, en cambio, el combustible ya está en estado gaseoso.
 
@@ -92,7 +102,7 @@ La intervención ante equipos energizados exige formación específica, procedim
 
 ## Clase D: metales que pueden arder
 
-Los fuegos de clase D involucran **metales combustibles**, como el **magnesio, sodio, potasio o titanio**, bajo condiciones capaces de sostener la combustión.
+Los fuegos de clase D involucran **metales combustibles**, como el **magnesio, sodio, potasio o titanio**, bajo condiciones capaces de sostener la combustión. El manual provincial menciona otros metales; su sola presencia en una estructura, sin embargo, no implica automáticamente un fuego clase D.
 
 La forma física importa: un metal en forma de **polvo, virutas o partículas finas** puede presentar riesgos muy diferentes a los de una pieza maciza del mismo material. Algunos metales calientes pueden reaccionar peligrosamente con sustancias que habitualmente asociamos a la extinción.
 
@@ -106,7 +116,7 @@ La palabra *litio* puede llevar a confundir estas baterías con los metales comb
 
 ## Clase K: aceites y grasas de cocción
 
-En la clase K encontramos fuegos asociados con **aceites y grasas de cocina**, especialmente en equipos como freidoras.
+En la clase K encontramos fuegos asociados con **aceites y grasas de cocina**, especialmente en equipos como freidoras. El manual santafesino de 2019/2020 los presenta como una clasificación estadounidense; actualmente la identificación K también se encuentra en el ámbito técnico argentino, de modo que no corresponde tratarla como una categoría exclusivamente extranjera.
 
 Aunque un aceite de cocina es un líquido, este escenario se distingue por las **temperaturas elevadas**, la gran cantidad de energía acumulada y las particularidades de la combustión de grasas calientes. Los medios utilizados para proteger estos riesgos deben estar **expresamente previstos para clase K**.
 
@@ -155,5 +165,7 @@ Distinguir una combustión de sólidos comunes, líquidos o gases inflamables, m
 **Clasificar es comprender el combustible y sus peligros, no simplemente memorizar una letra.**
 
 ---
+
+**Bibliografía formativa:** Federación Santafesina de Asociaciones de Bomberos Voluntarios, *Manual de Fuego — Primer Nivel, Módulo 1*, edición 2019/2020, apartado «Clasificación de los fuegos» (págs. 36–37) y «La extinción» (págs. 38–39). Las ilustraciones de Cuartelia son originales y no reproducen los gráficos del manual.
 
 *Contenido educativo de divulgación para bomberos y aspirantes. No sustituye la formación de academia, las normas aplicables ni las instrucciones operativas de cada institución. Las clasificaciones deben interpretarse según el sistema normativo empleado.*
