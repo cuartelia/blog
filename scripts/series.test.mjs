@@ -18,6 +18,8 @@ test('serie Fuego: catálogo y capítulo inicial',()=>{
  assert.equal(fire.series,'fuego');
  assert.equal(fire.chapter,'1');
  assert.equal(fire.draft,'false');
+ assert.match(read('src/content/articulos/fuego.md'),/^date: 2026-12-11$/m);
+ assert.match(series,/^date: 2026-12-11$/m);
 });
 
 test('referencias de series: no hay series faltantes ni números repetidos',()=>{
@@ -71,4 +73,11 @@ test('la Biblioteca muestra una tarjeta por serie dentro del mismo catálogo',()
  assert.match(card,/Serie: \{series\.data\.title\}/);
  assert.match(card,/capítulo publicado/);
  assert.doesNotMatch(library,/APRENDÉ EN SERIE/);
+});
+
+test('fecha de serie visible en ficha y catálogo',()=>{
+  assert.match(read('src/content.config.ts'),/date: z\.coerce\.date\(\)/);
+  assert.match(read('src/components/SeriesCard.astro'),/formattedDate\(series\.data\.date\)/);
+  assert.match(read('src/pages/series/[slug].astro'),/formattedDate\(item\.data\.date\)/);
+  assert.match(read('src/pages/series/[slug].astro'),/formattedDate\(chapter\.data\.date\)/);
 });

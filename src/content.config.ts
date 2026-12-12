@@ -30,6 +30,7 @@ const series = defineCollection({
     title: z.string(),
     description: z.string().max(220),
     image: z.string().startsWith('/').optional(),
+    date: z.coerce.date(),
     order: z.number().int().positive(),
     draft: z.boolean().default(false),
   }),
